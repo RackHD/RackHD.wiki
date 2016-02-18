@@ -17,18 +17,18 @@ Any proposal should contain the following:
 * [[Dell R730 SKU Pack|proposal-dell-r730-support]]
 * [[Discovery network topology|proposal-discover-network-topology]]
 * [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]]
-* [[HTTP Proxy in on-http|proposal-http-proxy-functionality]]
+* [[HTTP Proxy in on-http|proposal-http-proxy-functionality]] - COMPLETE
 * [[Inband Management|proposal-inband_management]]
-* [[Integration Testing|proposal-integration-testing]]
+* [[Integration Testing|proposal-integration-testing]] - COMPLETE
 * [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]]
-* [[Mock Service Testing|proposal-mock-service-testing]]
+* [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE
 * [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]]
 * [[Node Tagging|proposal-node-tagging]]
 * [[Technical Debt: on-core|proposal-on-core-technical-debt]]
-* [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]]
+* [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE
 * [[Panduit Smart Rack Support|proposal-panduit-smart-rack]]
 * [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]]
-* [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]
+* [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE?
 * [[Platform-A discovery|proposal-platformA-discovery-support]]
 * [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]]
 * [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]]
@@ -38,7 +38,7 @@ Any proposal should contain the following:
 * [[Redfish Discovery|proposal-redfish-discovery]]
 * [[Secure Erase Task|proposal-secure-erase-workflow-task]]
 * [[SKU Pack Registry|proposal-sku-pack-registry]]
-* [[SKU Packs|proposal-sku-packs]]
+* [[SKU Packs|proposal-sku-packs]] - COMPLETE
 * [[SLES OS Install|proposal-sles-os-install]]
 * [[SSDP Discovery|proposal-ssdp-discovery]]
 * [[Task Annotations and Documentation|proposal-task-annotation]]
