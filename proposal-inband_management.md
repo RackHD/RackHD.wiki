@@ -21,3 +21,7 @@ Extending the concepts of workflow orchestration to have more knowledge and (pot
   - extend OS.Install workflows to leverage an in-band connection to verify that the machine is responding via SSH prior to completing the OS.Install workflow
 
 ## API
+
+## Discussion
+
+https://groups.google.com/forum/#!topic/rackhd/MBHMujSuH5A
