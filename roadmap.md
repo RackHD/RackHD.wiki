@@ -4,6 +4,51 @@
 
 # WORK IN PROGRESS - DONT BELIEVE THIS YET!
 
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] |  |
+| [[Coverity auto-scan in CI|proposal-coverity]] |  |
+| [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] |  |
+| [[Dell R730 SKU Pack|proposal-dell-r730-support]] |  |
+| [[Discovery network topology|proposal-discover-network-topology]] |  |
+| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] |  |
+| [[HTTP Proxy in on-http|proposal-http-proxy-functionality]] - COMPLETE |  |
+| [[Inband Management|proposal-inband_management]] |  |
+| [[Integration Testing|proposal-integration-testing]] - COMPLETE |  |
+| [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] |  |
+| [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE |  |
+| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  |
+| [[Node Tagging|proposal-node-tagging]] |  |
+| [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  |
+| [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE |  |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] |  |
+| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] |  |
+| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? |  |
+| [[Platform-A discovery|proposal-platformA-discovery-support]] |  |
+| [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] |  |
+| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  |
+| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] |  |
+| [[RACADM Support|proposal-racadm-support]] |  |
+| [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] |  |
+| [[Redfish Discovery|proposal-redfish-discovery]] |  |
+| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  |
+| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |  |
+| [[SKU Pack Registry|proposal-sku-pack-registry]] |  |
+| [[SKU Packs|proposal-sku-packs]] - COMPLETE |  |
+| [[SLES OS Install|proposal-sles-os-install]] |  |
+| [[SSDP Discovery|proposal-ssdp-discovery]] |  |
+| [[Task Annotations and Documentation|proposal-task-annotation]] |  |
+| [[Ubuntu OS Install|proposal-ubuntu-os-install]] |  |
+| [[UEFI support|proposal-uefi-support]] |  |
+| [[V1.1 API Authenticaiton|proposal-v1.1-api-authentication]] |  |
+| [[V2 API|proposal-v2-api-with-swagger]] |  |
+| [[Workflow Automation Updates|proposal-workflow-automation-updates]] |  |
+| [[Workflow Fault Tolerance|proposal-workflow-ha]] |  |
+| [[Workflow Programability|proposal-workflow-programability]] |  |
+
+
+
+
 | Summary                                                               | Key              | Status          | Roadmap Category           | RackHD roadmap rank | DevLead             | SPEC                                                                                              | Tracker                                          |                                                            |                                                  |
 |-----------------------------------------------------------------------|------------------|-----------------|----------------------------|---------------------|---------------------|---------------------------------------------------------------------------------------------------|--------------------------------------------------|------------------------------------------------------------|--------------------------------------------------|
 | SKU Packs                                                             | ORFS-154         | Done            | Dell Workflows             | 1                   | gripen              | https://github.com/RackHD/specs/blob/master/sku_packs.md                                          | https://www.pivotaltracker.com/epic/show/2244710 |                                                            |                                                  |
