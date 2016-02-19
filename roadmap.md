@@ -45,7 +45,7 @@
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
-| [[SKU Pack Registry|proposal-sku-pack-registry]] | _unassigned_ |
+| [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] | _unassigned_ |
 
 
