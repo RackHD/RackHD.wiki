@@ -37,6 +37,7 @@ Any proposal should contain the following:
 * [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]]
 * [[Redfish Discovery|proposal-redfish-discovery]]
 * [[Secure Erase Task|proposal-secure-erase-workflow-task]]
+* [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]]
 * [[SKU Pack Registry|proposal-sku-pack-registry]]
 * [[SKU Packs|proposal-sku-packs]] - COMPLETE
 * [[SLES OS Install|proposal-sles-os-install]]
@@ -49,4 +50,3 @@ Any proposal should contain the following:
 * [[Workflow Automation Updates|proposal-workflow-automation-updates]]
 * [[Workflow Fault Tolerance|proposal-workflow-ha]]
 * [[Workflow Programability|proposal-workflow-programability]]
-* [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]]
