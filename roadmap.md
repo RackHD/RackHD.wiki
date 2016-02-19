@@ -29,7 +29,7 @@
 | [[Node Tagging|proposal-node-tagging]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
 | [[Redfish Discovery|proposal-redfish-discovery]] | gripen |
-| [[Platform-A discovery|proposal-platformA-discovery-support]] |  |
+| [[Platform-A discovery|proposal-platformA-discovery-support]] | gripen |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  maglev |
 | [[UEFI support|proposal-uefi-support]] |  gripen |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
