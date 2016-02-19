@@ -4,94 +4,96 @@
 
 # WORK IN PROGRESS - DONT BELIEVE THIS YET!
 
+## Q1 2016
+
+* Dell Hardware Support
 | Work Effort | Team Assigned | 
 | --- | --- |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] |  |
-| [[Coverity auto-scan in CI|proposal-coverity]] |  |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] |  |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] |  |
-| [[Discovery network topology|proposal-discover-network-topology]] |  |
-| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] |  |
-| [[HTTP Proxy in on-http|proposal-http-proxy-functionality]] - COMPLETE |  |
-| [[Inband Management|proposal-inband_management]] |  |
-| [[Integration Testing|proposal-integration-testing]] - COMPLETE |  |
-| [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] |  |
-| [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE |  |
-| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  |
-| [[Node Tagging|proposal-node-tagging]] |  |
-| [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  |
-| [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE |  |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] |  |
-| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] |  |
-| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? |  |
-| [[Platform-A discovery|proposal-platformA-discovery-support]] |  |
+| [[RACADM Support|proposal-racadm-support]] |  |
+
+* Quanta Hardware Support
+| Work Effort | Team Assigned | 
+| --- | --- |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] |  |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  |
-| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] |  |
-| [[RACADM Support|proposal-racadm-support]] |  |
-| [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] |  |
-| [[Redfish Discovery|proposal-redfish-discovery]] |  |
-| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  |
+
+
+* SKU and Tagging Improvements
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[SKU Packs|proposal-sku-packs]] - COMPLETE |  |
+| [[Node Tagging|proposal-node-tagging]] |  |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |  |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] |  |
-| [[SKU Packs|proposal-sku-packs]] - COMPLETE |  |
-| [[SLES OS Install|proposal-sles-os-install]] |  |
-| [[SSDP Discovery|proposal-ssdp-discovery]] |  |
-| [[Task Annotations and Documentation|proposal-task-annotation]] |  |
-| [[Ubuntu OS Install|proposal-ubuntu-os-install]] |  |
-| [[UEFI support|proposal-uefi-support]] |  |
+
+* Security Improvements
+| Work Effort | Team Assigned | 
+| --- | --- |
 | [[V1.1 API Authenticaiton|proposal-v1.1-api-authentication]] |  |
-| [[V2 API|proposal-v2-api-with-swagger]] |  |
-| [[Workflow Automation Updates|proposal-workflow-automation-updates]] |  |
+| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  |
+| [[Coverity auto-scan in CI|proposal-coverity]] |  |
+
+* Efficiency Improvements
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] - COMPLETE |  |
+| [[HTTP Proxy in on-http|proposal-http-proxy-functionality]] - COMPLETE |  |
+| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] |  |
+| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] |  |
+| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] |  |
+
+* Continuous Integration/Testing
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[Integration Testing|proposal-integration-testing]] - COMPLETE |  |
+| [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE |  |
+| [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE |  |
+| [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  |
+
+* Network Support
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  |
+| [[Discovery network topology|proposal-discover-network-topology]] |  |
+
+* Internal Hardware Support
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? |  |
+| [[Platform-A discovery|proposal-platformA-discovery-support]] |  |
+
+* Redfish 1.0 Support
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] |  |
+| [[Redfish Discovery|proposal-redfish-discovery]] |  |
+
+
+* PDU Support
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] |  |
+
+* Workflow Expansion
+| Work Effort | Team Assigned | 
+| --- | --- |
 | [[Workflow Fault Tolerance|proposal-workflow-ha]] |  |
+| [[Workflow Automation Updates|proposal-workflow-automation-updates]] |  |
+| [[Inband Management|proposal-inband_management]] |  |
+| [[Ubuntu OS Install|proposal-ubuntu-os-install]] |  |
+| [[SLES OS Install|proposal-sles-os-install]] |  |
+| [[Task Annotations and Documentation|proposal-task-annotation]] |  |
+| [[SSDP Discovery|proposal-ssdp-discovery]] |  |
+| [[UEFI support|proposal-uefi-support]] |  |
+
+* 
+| Work Effort | Team Assigned | 
+| --- | --- |
+| [[V2 API|proposal-v2-api-with-swagger]] |  |
 | [[Workflow Programability|proposal-workflow-programability]] |  |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] |  |
 
 
 
-
-| Summary                                                               | Key              | Status          | Roadmap Category           | RackHD roadmap rank | DevLead             | SPEC                                                                                              | Tracker                                          |                                                            |                                                  |
-|-----------------------------------------------------------------------|------------------|-----------------|----------------------------|---------------------|---------------------|---------------------------------------------------------------------------------------------------|--------------------------------------------------|------------------------------------------------------------|--------------------------------------------------|
-| SKU Packs                                                             | ORFS-154         | Done            | Dell Workflows             | 1                   | gripen              | https://github.com/RackHD/specs/blob/master/sku_packs.md                                          | https://www.pivotaltracker.com/epic/show/2244710 |                                                            |                                                  |
-| RackHD Integration Testing                                            | ORFS-148         | Done            | RackHD Open Source         | 1                   | gripen              | https://github.com/RackHD/specs/blob/master/integration-testing.md                                | https://www.pivotaltracker.com/epic/show/2240790 |                                                            |                                                  |
-| Provide HTTP Proxy in MonoRail to Installation Repos                  | ORFS-125         | Done            | RackHD Training Materials  | 1                   | maglev              | https://github.com/RackHD/specs/blob/master/http_proxy_functionality.md                           | https://www.pivotaltracker.com/epic/show/2242442 |                                                            |                                                  |
-| on-dhcp-proxy unit test coverage                                      | ORFS-145         | Done            | RackHD Open Source         | 1                   | stryker             | https://github.com/RackHD/specs/blob/master/on-dhcp-proxy-debt.md                                 | https://www.pivotaltracker.com/epic/show/2250198 |                                                            |                                                  |
-| Mock Service Testing                                                  | ORFS-135         | Done            | RackHD Open Source         | 1                   | monorail            | https://github.com/RackHD/specs/blob/master/Mock-Service-Testing.md                               | https://www.pivotaltracker.com/epic/show/2242380 |                                                            |                                                  |
-| IPMI Poller Improvements                                              | ORFS-134         | Done            | RackHD Efficiencies        | 1                   | stryker             | https://github.com/RackHD/specs/blob/master/ipmi-poller-improvements.md                           |                                                  |                                                            |                                                  |
-| Add optional API authentication to RackHD tech stack                  | ORFS-132         | Done            | RackHD Training Materials  | 1                   | maglev              | https://github.com/RackHD/specs/blob/master/v1.1_api_authentication.md                            | https://www.pivotaltracker.com/epic/show/2242464 |                                                            |                                                  |
-| API v2.0 swagger                                                      | ORFS-139         | Implementation  | RackHD Open Source         | 2                   | stryker             | https://github.com/RackHD/specs/blob/master/v2_api_with_swagger.md                                | https://www.pivotaltracker.com/epic/show/2244744 |                                                            |                                                  |
-| Redfish 1.0 Compliant APIs in RackHD                                  | ORFS-165         | Implementation  | RackHD Open Source         | 2                   | stryker             | https://github.com/RackHD/specs/blob/master/redfish_1.0_support.md                                | https://www.pivotaltracker.com/epic/show/2284467 |                                                            |                                                  |
-| RackHD footprint analysis and benchmarks                              | ORFS-140         | Implementation  | Network Orchestration      | 3                   | maglev + lykan      | https://github.com/RackHD/specs/blob/master/footprint_benchmark.md                                | https://www.pivotaltracker.com/epic/show/2256788 |                                                            |                                                  |
-| Dell R630 and R6320 Tier 3/4 Support                                  | ORFS-164         | Implementation  | Dell                       | 4                   | maglev              | https://github.com/RackHD/specs/blob/master/dell_r630_c6320_L2_support.md                         | https://www.pivotaltracker.com/epic/show/2247536 |                                                            |                                                  |
-| Workflow task - Dell RACADM support                                   | ORFS-146         | Implementation  | Dell Workflows             | 5                   | maglev              | https://github.com/RackHD/specs/blob/master/racadm_support.md                                     | https://www.pivotaltracker.com/epic/show/2256824 |                                                            |                                                  |
-| "Improvements to the graph runner for scalability                     |  fault-tolerance |  and debugging" | ORFS-100                   | Implementation      | RackHD Efficiencies | 6                                                                                                 | monorail                                         | https://github.com/RackHD/specs/blob/master/workflow-ha.md | https://www.pivotaltracker.com/epic/show/2242370 |
-| Network Management: Network Switch Discovery and Installation         | ORFS-124         | Implementation  | Network Management         | 7                   | monorail            | https://github.com/RackHD/specs/blob/master/network_switch_install.md                             | https://www.pivotaltracker.com/epic/show/2242362 |                                                            |                                                  |
-| in-band management workflows                                          | ORFS-143         | In Design       | RackHD Open Source         | 8                   | monorail            | https://github.com/RackHD/specs/blob/master/inband_management.md                                  | https://www.pivotaltracker.com/epic/show/2246394 |                                                            |                                                  |
-| RackHD Plaform-I HW Tier1/2 support         | ORFS-133         | Proposed        | Platform-I Workflows         | 8                   | maglev              | https://github.com/RackHD/specs/blob/master/platform-I-sku-pack.md                                | https://www.pivotaltracker.com/epic/show/2242456 |                                                            |                                                  |
-| Dell R730 Tier 1/2/3 support                                          | ORFS-169         | Proposed        | Dell Workflows             | 9                   | gripen              | https://github.com/RackHD/specs/blob/master/dell_r730_support.md                                  |                                                  |                                                            |                                                  |
-| Quanta 1U1N support                                                   | ORFS-170         | Proposed        | Solutions Engineering Need | 9                   | gripen              | https://github.com/RackHD/specs/blob/master/quanta-1u1n-support.md                                |                                                  |                                                            |                                                  |
-| Node and and Label System                                             | ORFS-155         | In Design       | RackHD Open Source         | 9                   | gripen              | https://github.com/RackHD/specs/blob/master/node-tagging.md                                       | https://www.pivotaltracker.com/epic/show/2250184 |                                                            |                                                  |
-| Workflow Automation Updates for setting BMC                           | ORFS-156         | Proposed        | RackHD Open Source         | 10                  | gripen              | https://github.com/RackHD/specs/blob/master/workflow-automation-updates.md                        | https://www.pivotaltracker.com/epic/show/2250190 |                                                            |                                                  |
-| Support DMTF SPMF for host discovery and management                   | ORFS-120         | Proposed        | Plaform-A Workflows            | 10                  | gripen              | https://github.com/RackHD/specs/blob/master/redfish-discovery.md                                  |                                                  |                                                            |                                                  |
-| Andromeda Platform Discovery Support                                  | ORFS-121         | Proposed        | Plaform-A Workflows            | 11                  | gripen              | https://github.com/RackHD/specs/blob/master/platformA_discovery_support.md                        |                                                  |                                                            |                                                  |
-| Quanta SKU pack with firmware                                         | ORFS-166         | Proposed        | Solutions Engineering Need | 11                  | maglev              | https://github.com/RackHD/specs/blob/master/quanta_sku_pack_with_firmware.md                      |                                                  |                                                            |                                                  |
-| SLES OS install                                                       | ORFS-152         | Proposed        | Solutions Engineering Need | 12                  | maglev              | https://github.com/RackHD/specs/blob/master/ubuntu_os_install.md                                  | https://www.pivotaltracker.com/epic/show/2250200 |                                                            |                                                  |
-| Ubuntu OS install                                                     | ORFS-167         | Proposed        | Solutions Engineering Need | 12                  | maglev              | https://github.com/RackHD/specs/blob/master/sles_os_install.md                                    | https://www.pivotaltracker.com/epic/show/2250212 |                                                            |                                                  |
-| RackHD task annotation and documentation generator                    | ORFS-168         | Proposed        | RackHD Training Materials  | 13                  | monorail            | https://github.com/RackHD/specs/blob/master/task_annotation.md                                    | https://www.pivotaltracker.com/epic/show/2242384 |                                                            |                                                  |
-| discover and create network to compute node topology                  | ORFS-152         | Proposed        | Solutions Engineering Need | 13                  | stryker             | https://github.com/RackHD/specs/blob/master/discovery_network_topology.md                         | https://www.pivotaltracker.com/epic/show/2250200 |                                                            |                                                  |
-| Enable SSDP based BMC discovery in RackHD                             | ORFS-136         | Proposed        | Dell Workflows             | 15                  | gripen              | https://github.com/RackHD/specs/blob/master/ssdp_discovery.md                                     | https://www.pivotaltracker.com/epic/show/2250212 |                                                            |                                                  |
-| footprint reduction - queue                                           | ORFS-141         | Proposed        | Network Orchestration      | 16                  |                     | https://github.com/RackHD/specs/blob/master/queue_footprint_reduction.md                          |                                                  |                                                            |                                                  |
-| UEFI Workflow Support                                                 | ORFS-69          | Implementation  | UEFI Support               | 16                  | gripen              | https://github.com/RackHD/specs/blob/master/uefi_support.md                                       | https://www.pivotaltracker.com/epic/show/2244728 |                                                            |                                                  |
-| footprint reduction - persistence                                     | ORFS-142         | Proposed        | Network Orchestration      | 17                  |                     | https://github.com/RackHD/specs/blob/master/persistence_footprint_reduction.md                    |                                                  |                                                            |                                                  |
-| Network Discovery Refresh                                             |                  | Proposed        | Network Management         | 19                  | monorail            |                                                                                                   | https://www.pivotaltracker.com/epic/show/2242378 |                                                            |                                                  |
-| Network Orchestration: Settings Discovery and Configuration for ports | ORFS-117         | Proposed        | Network Orchestration      | 21                  |                     | placeholder for RackHD work to integrate/install InfraEnablers                                    |                                                  |                                                            |                                                  |
-| secure erase                                                          | ORFS-153         | Proposed        | Solutions Engineering Need | 22                  | maglev              | https://github.com/RackHD/specs/blob/master/secure_erase.md                                       | https://www.pivotaltracker.com/epic/show/2242444 |                                                            |                                                  |
-| core library technical debt service                                   | ORFS-144         | Proposed        | RackHD Open Source         | 23                  |                     | https://github.com/RackHD/specs/blob/master/on-core-technical-debt.md                             |                                                  |                                                            |                                                  |
-| Enhance programmability within workflow definitions                   | ORFS-112         | Proposed        | RackHD Training Materials  | 24                  | monorail            | https://github.com/RackHD/specs/blob/master/workflow_programability.md                            | https://www.pivotaltracker.com/epic/show/2242364 |                                                            |                                                  |
-| Perform Static Code Analysis                                          | ORFS-147         | Proposed        | OSE Org Transition Work    | 25                  |                     | https://github.com/RackHD/specs/blob/master/coverity.md                                           |                                                  |                                                            |                                                  |
-| Extend IPI PDU telemetry to rack data                                 | ORFS-116         | Proposed        | Solutions Engineering Need | 26                  |                     | https://github.com/RackHD/specs/blob/master/panduit-smart-rack.md                                 |                                                  |                                                            |                                                  |
-| SKU pack registry                                                     |                  | Design          | RackHD Open Source         | 29                  |                     | https://github.com/RackHD/specs/blob/master/sku-pack-registry.md                                  | https://www.pivotaltracker.com/epic/show/2268082 |                                                            |                                                  |
-| Lookup Service Improvements                                           |                  | Proposed        | Solutions Engineering Need | 30                  | monorail            |                                                                                                   | https://www.pivotaltracker.com/epic/show/2242376 |                                                            |                                                  |
-| Asynchronous Microkernel command support                              |                  | Proposed        | RackHD Open Source         | 31                  | monorail            |                                                                                                   | https://www.pivotaltracker.com/epic/show/2242354 |                                                            |                                                  |
-| Additional metadata capabilities to api/1.1/files                     |                  | Proposed        | Solutions Engineering Need | 32                  | monorail            |                                                                                                   | https://www.pivotaltracker.com/epic/show/2242352 |                                                            |                                                  |
-| ARP based IP lookup poller                                            | ORFS-171         | Proposed        | RackHD Open Source         | 33                  |                     | https://github.com/RackHD/RackHD/wiki/proposal-arp-based-ip-lookup-poller                         |                                                  |                                                            |                                                  |
-| SKU Template rendering in task workflow definitions                   | ORFS-172         | Proposed        | RackHD Open Source         | 34                  |                     | https://github.com/RackHD/RackHD/wiki/proposal-SKU-Template-Rendering-in-Task-Workflow-Definition |                                                  |                                                            |                                                  |
