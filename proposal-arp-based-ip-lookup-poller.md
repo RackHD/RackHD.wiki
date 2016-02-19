@@ -28,3 +28,7 @@ leveraging the OS's arp cache (including refreshing it when necessary).
   
 
 ## API
+
+## Discussion
+
+https://groups.google.com/forum/#!topic/rackhd/of_qfrdU_v8
