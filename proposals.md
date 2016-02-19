@@ -49,3 +49,4 @@ Any proposal should contain the following:
 * [[Workflow Automation Updates|proposal-workflow-automation-updates]]
 * [[Workflow Fault Tolerance|proposal-workflow-ha]]
 * [[Workflow Programability|proposal-workflow-programability]]
+* [[SKU Template Rendering in Task Workflow Definition|SKU Template Rendering in Task Workflow Definition]]
