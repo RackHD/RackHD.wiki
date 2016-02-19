@@ -23,7 +23,6 @@
 | [[Workflow Fault Tolerance|proposal-workflow-ha]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242370) |
 | [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2246394) |
 | [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
-| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] | maglev |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | maglev |
 | [[Redfish Discovery|proposal-redfish-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
@@ -40,6 +39,8 @@
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
+| Full Redfish 1.0 Northbound API support |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
+| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  _unassigned_ |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
