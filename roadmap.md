@@ -6,7 +6,7 @@
 
 ## 2016 Stack Rank
 
-| Work Effort | Team Assigned | 
+| Work Effort | Driving Team| 
 | --- | --- |
 | [[SKU Packs|proposal-sku-packs]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2244710) |
 | [[Integration Testing|proposal-integration-testing]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2240790) |
