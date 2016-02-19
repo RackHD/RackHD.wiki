@@ -7,6 +7,7 @@
 ## Q1 2016
 
 * Dell Hardware Support
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] |  |
@@ -14,6 +15,7 @@
 | [[RACADM Support|proposal-racadm-support]] |  |
 
 * Quanta Hardware Support
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] |  |
@@ -21,6 +23,7 @@
 
 
 * SKU and Tagging Improvements
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[SKU Packs|proposal-sku-packs]] - COMPLETE |  |
@@ -29,6 +32,7 @@
 | [[SKU Pack Registry|proposal-sku-pack-registry]] |  |
 
 * Security Improvements
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[V1.1 API Authenticaiton|proposal-v1.1-api-authentication]] |  |
@@ -36,6 +40,7 @@
 | [[Coverity auto-scan in CI|proposal-coverity]] |  |
 
 * Efficiency Improvements
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] - COMPLETE |  |
@@ -45,6 +50,7 @@
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] |  |
 
 * Continuous Integration/Testing
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Integration Testing|proposal-integration-testing]] - COMPLETE |  |
@@ -53,18 +59,21 @@
 | [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  |
 
 * Network Support
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  |
 | [[Discovery network topology|proposal-discover-network-topology]] |  |
 
 * Internal Hardware Support
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? |  |
 | [[Platform-A discovery|proposal-platformA-discovery-support]] |  |
 
 * Redfish 1.0 Support
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] |  |
@@ -72,25 +81,28 @@
 
 
 * PDU Support
+
 | Work Effort | Team Assigned | 
 | --- | --- |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] |  |
 
-* Workflow Expansion
+* Workflow Tasks Expansion
+
 | Work Effort | Team Assigned | 
 | --- | --- |
-| [[Workflow Fault Tolerance|proposal-workflow-ha]] |  |
 | [[Workflow Automation Updates|proposal-workflow-automation-updates]] |  |
 | [[Inband Management|proposal-inband_management]] |  |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] |  |
 | [[SLES OS Install|proposal-sles-os-install]] |  |
 | [[Task Annotations and Documentation|proposal-task-annotation]] |  |
-| [[SSDP Discovery|proposal-ssdp-discovery]] |  |
-| [[UEFI support|proposal-uefi-support]] |  |
 
-* 
+* Feature Expansion
+
 | Work Effort | Team Assigned | 
 | --- | --- |
+| [[Workflow Fault Tolerance|proposal-workflow-ha]] |  |
+| [[SSDP Discovery|proposal-ssdp-discovery]] |  |
+| [[UEFI support|proposal-uefi-support]] |  |
 | [[V2 API|proposal-v2-api-with-swagger]] |  |
 | [[Workflow Programability|proposal-workflow-programability]] |  |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] |  |
