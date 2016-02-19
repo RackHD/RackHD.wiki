@@ -40,7 +40,7 @@
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | Full Redfish 1.0 Northbound API support |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
-| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]]  - COMPLETE? | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
+| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  _unassigned_ |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
@@ -48,6 +48,5 @@
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] | _unassigned_ |
-
-
-
+| Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
+| Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
