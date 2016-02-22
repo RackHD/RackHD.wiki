@@ -1,8 +1,7 @@
 # V1.1 API Authentication
 
-- (accepted)
-
 (from ORFS-132)
+## STATUS: COMPLETED
 
 ## Background
 
