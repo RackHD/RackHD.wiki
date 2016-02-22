@@ -1,6 +1,6 @@
 # Full Redfish 1.0 API RackHD Support
 
-•(ORFS-XXX)
+•(ORFS-173)
 
 ## Background
 
