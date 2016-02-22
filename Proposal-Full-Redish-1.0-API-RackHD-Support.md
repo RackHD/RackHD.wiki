@@ -1,0 +1,17 @@
+# Full Redfish 1.0 API RackHD Support
+
+•(ORFS-XXX)
+
+## Background
+
+This effort will complete development of the RackHD Northbound Redfish 1.0 Compliant APIs. This aligns with the "Redfish Discovery" feature development where RackHD will soon support interrogating a remote machine with a standardized RedFish 1.0 specification and creating the relevant compute node and catalogs.  This will help provide a consistent data model view for the underlying catalogs of interrogated data. 
+
+## Goals
+•Develop Redfish 1.0 Compliant APIs in RackHD for /Managers  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /AccountService  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /SessionService  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /EventService 
+
+## Success Criteria
+
+Successful completion of this functional specification consists of the completion of all above goals, have corresponding unit and functional tests passing in RackHD CI, and documented in the RackHD User's Guide (http://rackhd.readthedocs.org/en/latest/rackhd/index.html).  
