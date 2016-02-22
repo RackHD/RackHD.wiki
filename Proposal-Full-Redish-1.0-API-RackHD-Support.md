@@ -4,7 +4,7 @@
 
 ## Background
 
-This effort will complete development of the RackHD Northbound Redfish 1.0 Compliant APIs. This aligns with the "Redfish Discovery" feature development where RackHD will soon support interrogating a remote machine with a standardized RedFish 1.0 specification and creating the relevant compute node and catalogs.  This will help provide a consistent data model view for the underlying catalogs of interrogated data. 
+This effort will complete the development of the RackHD Northbound Redfish 1.0 Compliant APIs. This aligns with the "Redfish Discovery" feature development where RackHD will soon support interrogating a remote machine with a standardized RedFish 1.0 specification and creating the relevant compute node and catalogs.  This will help provide a common data model view for the underlying catalogs of interrogated data. 
 
 ## Goals
 •Develop Redfish 1.0 Compliant APIs in RackHD for /Managers  
