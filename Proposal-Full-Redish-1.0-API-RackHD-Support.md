@@ -10,7 +10,12 @@ This effort will complete development of the RackHD Northbound Redfish 1.0 Compl
 •Develop Redfish 1.0 Compliant APIs in RackHD for /Managers  
 •Develop Redfish 1.0 Compliant APIs in RackHD for /AccountService  
 •Develop Redfish 1.0 Compliant APIs in RackHD for /SessionService  
-•Develop Redfish 1.0 Compliant APIs in RackHD for /EventService 
+•Develop Redfish 1.0 Compliant APIs in RackHD for /EventService  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /ManagerAccounts  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /Registries  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /Roles  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /Schemas  
+•Develop Redfish 1.0 Compliant APIs in RackHD for /Sessions  
 
 ## Success Criteria
 
