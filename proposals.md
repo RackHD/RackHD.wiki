@@ -35,6 +35,7 @@ Any proposal should contain the following:
 * [[Footprint reduction from Queue|proposal-queue-footprint-reduction]]
 * [[RACADM Support|proposal-racadm-support]]
 * [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]]
+* [[Full Redfish 1.0 API RackHD Support|Proposal-Full-Redish-1.0-API-RackHD-Support]]
 * [[Redfish Discovery|proposal-redfish-discovery]]
 * [[Secure Erase Task|proposal-secure-erase-workflow-task]]
 * [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]]
