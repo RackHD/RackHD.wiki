@@ -1,6 +1,6 @@
 # SKU Packs
 
-- (accepted)
+## STATUS: COMPLETED
 
 ## Background
 
