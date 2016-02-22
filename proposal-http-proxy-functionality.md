@@ -1,6 +1,7 @@
 # Add HTTP proxy functionality
 
 (from ORFS-125)
+## STATUS: COMPLETED
 
 ## Background
 
