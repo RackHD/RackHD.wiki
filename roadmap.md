@@ -15,7 +15,7 @@
 | [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE | [stryker](https://www.pivotaltracker.com/epic/show/2250198) |
 | [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242380) |
 | [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] - COMPLETE | stryker |
-| [[V1.1 API Authentication|proposal-v1.1-api-authentication]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242464) |
+| [[V1.1 API Authentication|proposal-v1.1-api-authentication]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2242464) |
 | [[V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2284467) |
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev](https://www.pivotaltracker.com/epic/show/2256788) |
