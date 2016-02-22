@@ -1,7 +1,6 @@
 #Integration Testing
 
-- (accepted)
-
+## STATUS: COMPLETED
 
 ## Background
 
