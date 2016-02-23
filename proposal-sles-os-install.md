@@ -23,3 +23,7 @@ OS install workflows to also specify post-OS install static network configuratio
     leveraging the RackHD proxy configuration
   - add user's guide documentation/example on how to invoke a SLES install
     workflow based on the user's guide install documentation
+
+## Related github issues
+
+ - https://github.com/RackHD/RackHD/issues/51
