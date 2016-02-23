@@ -15,7 +15,7 @@ This effort will complete the development of the RackHD Northbound Redfish 1.0 C
 •Develop Redfish 1.0 Compliant APIs in RackHD for /Registries  
 •Develop Redfish 1.0 Compliant APIs in RackHD for /Roles  
 •Develop Redfish 1.0 Compliant APIs in RackHD for /Schemas  
-•Develop Redfish 1.0 Compliant APIs in RackHD for /Sessions  
+
 
 ## Success Criteria
 
