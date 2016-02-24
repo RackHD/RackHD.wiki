@@ -31,7 +31,7 @@
 | [[Node Tagging|proposal-node-tagging]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  maglev |
-| [[UEFI support|proposal-uefi-support]] |  gripen |
+| [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242384) -> maglev |
