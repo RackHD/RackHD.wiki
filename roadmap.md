@@ -51,3 +51,4 @@
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] | _unassigned_ |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
+| [[Intel RSA Architecture discovery and alignment|[proposal-intel-rsa-investigation]] |  _unassigned_ |
