@@ -3,6 +3,8 @@
 - (accepted)
 (from ORFS-100)
 
+## STATUS: COMPLETED
+
 ## Background
 
 Within the on-taskgraph graph runner, there is too much state stored in memory that is not persisted or accessible out of process (and therefore the inability to spin-up new task runners to meet demand). Graph state should be stored in the database with little to no in-memory state, such that tasks can be picked up by more than one process. This will increase the scalability, fault-tolerance, and debuggability of graphs. Additionally, general refactoring of technical debt in the graph and task projects needs to be undertaken to support the above goals.
