@@ -49,5 +49,5 @@ Any proposal should contain the following:
 * [[V1.1 API Authenticaiton|proposal-v1.1-api-authentication]]
 * [[V2 API|proposal-v2-api-with-swagger]]
 * [[Workflow Automation Updates|proposal-workflow-automation-updates]]
-* [[Workflow Fault Tolerance|proposal-workflow-ha]]
+* [[Workflow Fault Tolerance|proposal-workflow-ha]] - COMPLETE
 * [[Workflow Programability|proposal-workflow-programability]]
