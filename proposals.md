@@ -23,7 +23,7 @@ Any proposal should contain the following:
 * [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]]
 * [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE
 * [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]]
-* [[Node Tagging|proposal-node-tagging]]
+* [[Node Tagging|proposal-node-tagging]] - COMPLETE
 * [[Technical Debt: on-core|proposal-on-core-technical-debt]]
 * [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE
 * [[Panduit Smart Rack Support|proposal-panduit-smart-rack]]
@@ -36,7 +36,7 @@ Any proposal should contain the following:
 * [[RACADM Support|proposal-racadm-support]]
 * [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]]
 * [[Full Redfish 1.0 API RackHD Support|Proposal-Full-Redish-1.0-API-RackHD-Support]]
-* [[Redfish Discovery|proposal-redfish-discovery]]
+* [[Redfish Discovery|proposal-redfish-discovery]] - COMPLETE
 * [[Secure Erase Task|proposal-secure-erase-workflow-task]]
 * [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]]
 * [[SKU Pack Registry|proposal-sku-pack-registry]]
