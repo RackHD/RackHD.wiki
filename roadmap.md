@@ -28,7 +28,7 @@
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | maglev |
 | [[Redfish Discovery|proposal-redfish-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
-| [[Node Tagging|proposal-node-tagging]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
+| [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  maglev |
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
