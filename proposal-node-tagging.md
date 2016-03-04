@@ -1,5 +1,7 @@
 # Node Tag and Label System
+(from ORFS-155)
 
+## STATUS: COMPLETED
 ## Background
 
 Identified the need to be able to assign tags to a node and act on pools of nodes based on tags. Examples tags can include “quarantine”, “allocated”, “unallocated”, “provisioned”, etc…  
