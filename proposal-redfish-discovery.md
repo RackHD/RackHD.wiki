@@ -2,6 +2,8 @@
 
 (from ORFS-120)
 
+## STATUS: COMPLETED
+
 ## Background
 
 The server industry has been traditionally using the IPMI protocol that was designed for a specific purpose of system management. However, with the industry shifting to network based programming interfaces, Restful interface architecture types such as DMTF SPMF (Redfish) have started to appear (Fall 2015) and will become more pervasive in 2016. As such, RackHD needs to support not only the legacy protocols such as IPMI, but also new Restful interfaces such as DMTF SPMF.
