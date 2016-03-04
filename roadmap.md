@@ -26,7 +26,7 @@
 | [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] | maglev |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | maglev |
-| [[Redfish Discovery|proposal-redfish-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
+| [[Redfish Discovery|proposal-redfish-discovery]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
