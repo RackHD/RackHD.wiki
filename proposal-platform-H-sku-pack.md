@@ -1,6 +1,6 @@
 # Platform-H SKU pack
 
-(from ORFS-133)
+(from ORFS-174)
 
 ## Background
 
