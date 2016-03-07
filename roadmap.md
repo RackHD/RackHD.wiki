@@ -52,3 +52,4 @@
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Intel RSA Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
+| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] | _unassigned_ |
