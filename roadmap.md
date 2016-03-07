@@ -34,7 +34,7 @@
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
-| [[Task Annotations and Documentation|proposal-task-annotation]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242384) -> maglev |
+| [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[Discovery network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[SSDP Discovery|proposal-ssdp-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
