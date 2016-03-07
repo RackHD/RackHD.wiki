@@ -24,8 +24,5 @@ existing reference workflows, etc.
    - macaddress of all nics
    - CPU count, speed
    - DIMM count, genealogy
-- OS installation
-   - CentOS/RHEL
-   - ESXi 6.0
 
 ## API
