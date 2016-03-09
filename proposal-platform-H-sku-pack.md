@@ -16,6 +16,7 @@ existing reference workflows, etc.
 
 ## Goals
 
+ - Validation of dmi, ipmi, lspci, lshw catalog parsing to verify all nics are identified
  - Discovery:
    - product name
    - part number
