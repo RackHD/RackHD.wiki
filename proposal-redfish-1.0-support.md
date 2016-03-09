@@ -1,6 +1,6 @@
 # Redfish 1.0 Support
 
-(from ORFS-XXX)
+(from ORFS-165)
 
 ## Background
 
