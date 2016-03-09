@@ -16,7 +16,7 @@ Within the on-taskgraph graph runner, there is too much state stored in memory t
 * TaskGraph runners should be more like normal schedulers and be able to pick up Task work items that belong to any graph.
 * Tasks and graph context should be stored in the database, and tasks should be able to access one or many context objects in the database.
 * Task and graph data structures should be reasonably human-readable for debugging/tracing, and be size-efficient.
-* Base task definitions should be merged into Job class schemas.
+
 
 ## API
 
