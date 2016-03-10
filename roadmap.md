@@ -30,7 +30,7 @@
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [maglev](https://www.pivotaltracker.com/epic/show/2336795) |
-
+| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 
 
 ### Q2
@@ -47,7 +47,6 @@
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
-| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Technical Debt: on-core|proposal-on-core-technical-debt]] |  _unassigned_ |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
