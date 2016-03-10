@@ -43,6 +43,7 @@ Any proposal should contain the following:
 * [[SKU Packs|proposal-sku-packs]] - COMPLETE
 * [[SLES OS Install|proposal-sles-os-install]]
 * [[SSDP Discovery|proposal-ssdp-discovery]]
+* [[Swagger AuthN AuthZ]]
 * [[Task Annotations and Documentation|proposal-task-annotation]]
 * [[Ubuntu OS Install|proposal-ubuntu-os-install]]
 * [[UEFI support|proposal-uefi-support]]
