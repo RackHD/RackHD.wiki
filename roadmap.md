@@ -30,7 +30,8 @@
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
-| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  maglev |
+| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] | maglev |
+| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [maglev](https://www.pivotaltracker.com/epic/show/2336795) |
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
@@ -52,4 +53,3 @@
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Intel RSA Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
-| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] | _unassigned_ |
