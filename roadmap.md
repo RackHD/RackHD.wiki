@@ -17,18 +17,18 @@
 | [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] - COMPLETE | stryker |
 | [[V1.1 API Authentication|proposal-v1.1-api-authentication]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2242464) |
 | [[V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
-| [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2284467) |
+| [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2284467) |
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev](https://www.pivotaltracker.com/epic/show/2256788) |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
 | [[RACADM Support|proposal-racadm-support]] |  [maglev](https://www.pivotaltracker.com/epic/show/2256824) |
-| [[Workflow Fault Tolerance|proposal-workflow-ha]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242370) |
+| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] | maglev |
+| [[Workflow Fault Tolerance|proposal-workflow-ha]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242370) |
 | [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
 | [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
 | [[Redfish Discovery|proposal-redfish-discovery]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
-| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] | maglev |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [maglev](https://www.pivotaltracker.com/epic/show/2336795) |
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
