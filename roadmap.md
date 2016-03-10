@@ -3,9 +3,9 @@
 * [[Development Teams|devteams]]
 * [Cross-team Work Efforts Dashboard](http://heckj.github.io/ptclientside/)
 
-# WORK IN PROGRESS - DONT BELIEVE THIS YET!
-
 ## 2016 Stack Rank
+
+### Q1
 
 | Work Effort | Driving Team| 
 | --- | --- |
@@ -30,6 +30,13 @@
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [maglev](https://www.pivotaltracker.com/epic/show/2336795) |
+
+
+
+### Q2
+
+| Work Effort | Driving Team| 
+| --- | --- |
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
