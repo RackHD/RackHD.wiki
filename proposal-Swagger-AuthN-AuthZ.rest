@@ -3,6 +3,8 @@ Background
 
 We need a method to define authn/authz on a per-method basis within the swagger files.  Per-method access is defined by an access control list and a authentication type required.  The access control list is a set of privileges that are owned by roles.  Users can be assigned a role, which in turn grants them a set of privileges.
 
+In support of Redfish AuthN/AuthZ (section 9.3.8 of http://www.dmtf.org/sites/default/files/standards/documents/DSP0266_1.0.1.pdf)
+
 Goals
 -----------------------------------------
 - Create a fitting to enact authn per route/method
