@@ -9,7 +9,7 @@ Goals
 - Create a fitting to enact authz per route/method
 - Create a definition mapping of roles(groups) to privileges(permissions)
 - Create a local user login using 1-way password (hashing) without precomputed elements
-- Refactor current authentication to remove decodable password(unsecure), pre-calculated salt(unsecure), and pre-calculated hash(unsecure)
+- Refactor current authentication to remove precomputed elements
 
 on-core Implementation Details
 -----------------------------------------
