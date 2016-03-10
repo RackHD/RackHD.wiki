@@ -1,0 +1,29 @@
+Background
+======================
+
+We need a method to define authn/authz on a per-method basis within the swagger files.  Per-method access is defined by an access control list and a authentication type required.  The access control list is a set of privileges that are owned by roles.  Users can be assigned a role, which in turn grants them a set of privileges.
+
+Goals
+-----------------------------------------
+- Create a fitting to enact authn per route/method
+- Create a fitting to enact authz per route/method
+- Create a definition mapping of roles(groups) to privileges(permissions)
+- Create a local user login using 1-way password (hashing) without precomputed elements
+- Refactor current authentication to remove decodable password(unsecure), pre-calculated salt(unsecure), and pre-calculated hash(unsecure)
+
+on-core Implementation Details
+-----------------------------------------
+- on-core is modified to add localusers, roles models.  Local users uses bcrypt to hash passwords.
+- on-core is modified to add Unauthorized and Forbidden errors
+
+on-http Implementation Details
+-----------------------------------------
+- swagger-authn fitting is created.  x-authentication-type is used to define the list of authentication strategies that will be used by passport to authenticate a user.  Upon authentication, req.user is set to the username and req.isAuthenticated() will return true.
+- swagger-authz fitting is created. x-privileges is used to define the required privilege necessary to access the method.  Upon authorization, req.roles is set to the current user's privileges and req.hasRole(role) can be used by downstream middleware to perform per-privilege logic
+- The monorail 2.0 and Redfish 1.0 swagger files are marked up with x-authentication-type and x-privileges (first-pass)
+- A 2.0 /users route is added to create users and update users.  The user model (defined in monorail-2.0.yaml) is defined.  The initial user must be added either when authentication is off, or through the local user exception.
+- A local user exception is implemented.  When RackHD is first installed and authentication is enabled, an initial user can be added even when unauthenticated provided that the HTTP request is made to 127.0.0.1. A configuration value 'enableLocalHostException' can be used to turn this behavior off.  The default is to have it enabled.
+
+Breaking change
+-----------------------------------------
+RackHD no longer stores a default user/password.  The local user exception must be used to add an initial user.  With no users configured, only methods with x-authentication-type of 'anonymous' can be reached.
