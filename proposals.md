@@ -34,7 +34,7 @@ Any proposal should contain the following:
 * [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]]
 * [[Footprint reduction from Queue|proposal-queue-footprint-reduction]]
 * [[RACADM Support|proposal-racadm-support]]
-* [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]]
+* [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] - COMPLETE
 * [[Full Redfish 1.0 API RackHD Support|Proposal-Full-Redish-1.0-API-RackHD-Support]]
 * [[Redfish Discovery|proposal-redfish-discovery]] - COMPLETE
 * [[Secure Erase Task|proposal-secure-erase-workflow-task]]
