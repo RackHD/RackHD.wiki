@@ -2,6 +2,8 @@
 
 (from ORFS-165)
 
+## STATUS: COMPLETED
+
 ## Background
 
 Identify the most critical Redfish 1.0 Compliant APIs and develop the support for them in RackHD
