@@ -29,7 +29,7 @@
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
-| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [maglev](https://www.pivotaltracker.com/epic/show/2336795) |
+| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 
 
