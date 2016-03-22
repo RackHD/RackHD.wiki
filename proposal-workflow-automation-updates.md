@@ -1,5 +1,9 @@
 # Workflow Automation Updates
 
+(from ORFS-156)
+
+## STATUS: COMPLETED
+
 ## Background
 
 While working with manufacturing, there was feedback on the many manual steps for preparing the compute node to run RackHD.  The BMC username and password is one of the manual steps that can be automated.
