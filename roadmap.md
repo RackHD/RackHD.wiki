@@ -21,7 +21,7 @@
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev](https://www.pivotaltracker.com/epic/show/2256788) |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
 | [[RACADM Support|proposal-racadm-support]] |  [maglev](https://www.pivotaltracker.com/epic/show/2256824) |
-| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2384349) |
+| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2384349) |
 | [[Workflow Fault Tolerance|proposal-workflow-ha]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242370) |
 | [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
 | [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
