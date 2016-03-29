@@ -53,7 +53,7 @@
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
-| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] | _unassigned_ |
+| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Intel RSA Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
