@@ -16,45 +16,61 @@
 | [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242380) |
 | [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] - COMPLETE | stryker |
 | [[V1.1 API Authentication|proposal-v1.1-api-authentication]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2242464) |
-| [[V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2284467) |
-| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev](https://www.pivotaltracker.com/epic/show/2256788) |
-| [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
 | [[RACADM Support|proposal-racadm-support]] |  [maglev](https://www.pivotaltracker.com/epic/show/2256824) |
 | [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2384349) |
 | [[Workflow Fault Tolerance|proposal-workflow-ha]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242370) |
-| [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
-| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
 | [[Redfish Discovery|proposal-redfish-discovery]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
-| [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
 | [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
-| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
-| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 
 
 ### Q2
 
+
+
 | Work Effort | Driving Team| 
 | --- | --- |
+| [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
+| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
+| [[V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
+| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev](https://www.pivotaltracker.com/epic/show/2256788) |
+| [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
+| [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
+| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
+| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[Discovery network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[SSDP Discovery|proposal-ssdp-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2250212) |
+| [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
+| [[Dell R730 SKU Pack|proposal-dell-r730-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
+| [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
-| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
-| [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
-| [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
+| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
+| [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
+
+## Unscheduled
+
+| RackHD in a Network Switch deployment | _unassigned_ |
+| Docker deployment with Clair scanning for security | _unassigned_ |
+| extend integration tests to measure line-by-line code coverage during runs | _unassigned_ |
+| Event & Alert structure documentation | _unassigned_ |
+| StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
+| fully convert to Node5, drop node 0.10 support | _unassigned_ |
+| InService compute agent install and configuration | _unassigned_ |
+| Windows OS provisioning workflow and examples | _unassigned_ |
+| (optional/configurable) Postgres persistent backend for RackHD | _unassigned_ |
+| Check and Set workflow for all firmware in a hardware SKU | _unassigned_ |
+| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
-| [[Intel RSA Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
-| [[Dell R730 SKU Pack|proposal-dell-r730-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
-| [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
+| [[Intel RSA Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
