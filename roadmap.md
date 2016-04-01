@@ -48,14 +48,14 @@
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
-| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
-| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
+| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
+| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
 
 ### Unscheduled
 
