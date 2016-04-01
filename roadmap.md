@@ -57,8 +57,10 @@
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
 
-## Unscheduled
+### Unscheduled
 
+| Work Effort | Driving Team| 
+| --- | --- |
 | RackHD in a Network Switch deployment | _unassigned_ |
 | Docker deployment with Clair scanning for security | _unassigned_ |
 | extend integration tests to measure line-by-line code coverage during runs | _unassigned_ |
@@ -70,6 +72,7 @@
 | (optional/configurable) Postgres persistent backend for RackHD | _unassigned_ |
 | Check and Set workflow for all firmware in a hardware SKU | _unassigned_ |
 | CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
+| WS-MAN CIM Southbound protocol support | _unassigned_ |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
