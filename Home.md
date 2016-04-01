@@ -7,4 +7,3 @@
   * [Development Guide](http://rackhd.readthedocs.org/en/latest/devguide/index.html)
 * [Issues/Buglist](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3ARackHD)
 * [[Roadmap|roadmap]]
-* [[Proposals/RFCS|proposals]]
