@@ -65,7 +65,7 @@
 | RackHD in a Network Switch deployment | _unassigned_ |
 | [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _unassigned_ |
 | extend integration tests to measure line-by-line code coverage during runs | _unassigned_ |
-| Event & Alert structure documentation | _unassigned_ |
+| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _unassigned_ |
 | StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
 | fully convert to Node5, drop node 0.10 support | _unassigned_ |
 | InService compute agent install and configuration | _unassigned_ |
