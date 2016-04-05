@@ -61,6 +61,7 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
+| Integration Test Deterministic improvements | _unassigned_ (Stryker?) |
 | RackHD in a Network Switch deployment | _unassigned_ |
 | Docker deployment with Clair scanning for security | _unassigned_ |
 | extend integration tests to measure line-by-line code coverage during runs | _unassigned_ |
