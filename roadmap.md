@@ -77,4 +77,4 @@
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
-| [[Intel RSA Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
+| [[Intel Rack Scale Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
