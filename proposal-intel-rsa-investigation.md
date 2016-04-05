@@ -1,4 +1,4 @@
-# Intel RSA architecture investigation and alignment
+# Intel Rack Scale Architecture investigation and alignment
 
 - (ORFS-...)
 
