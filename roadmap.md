@@ -64,7 +64,7 @@
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | _unassigned_ (Stryker?) |
 | RackHD in a Network Switch deployment | _unassigned_ |
 | [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _unassigned_ |
-| extend integration tests to measure line-by-line code coverage during runs | _unassigned_ |
+| [[Integration test expansion|proposal-integration-test-expansion]] | _unassigned_ |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _unassigned_ |
 | StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
 | [[node4 by default|proposal-node4-by-default]] | _unassigned_ |
