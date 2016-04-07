@@ -73,7 +73,7 @@
 | (optional/configurable) Postgres persistent backend for RackHD | _unassigned_ |
 | Check and Set workflow for all firmware in a hardware SKU | _unassigned_ |
 | CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
-| WS-MAN CIM Southbound protocol support | _unassigned_ |
+| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _unassigned_ |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
