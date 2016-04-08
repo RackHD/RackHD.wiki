@@ -68,6 +68,7 @@
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _unassigned_ |
 | StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
 | [[node4 by default|proposal-node4-by-default]] | _unassigned_ |
+| [[authentication on by default|proposal-authentication-on-by-default]] | _unassigned_ |
 | InService compute agent install and configuration | _unassigned_ |
 | Windows OS provisioning workflow and examples | _unassigned_ |
 | (optional/configurable) Postgres persistent backend for RackHD | _unassigned_ |
