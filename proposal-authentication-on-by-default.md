@@ -16,7 +16,18 @@ Most of the heavy lifting to enable this is already complete, but we will need s
 - update the web UI hosted on github to support a RackHD instance using authentication + TLS
 - update our CI/integration testing mechanisms to validation authentication & TLS on by default for user APIs (north-bound interface)
 - leverage the Redfish 1.0 SessionService and Roles URI endpoints and resources to handle administration needs for RBAC, password updates, etc.
+- establish default privileges for the 2.0 RackHD API
+- document how to establish the first use, and consider ease of use/setup improvements around that process for standing up RackHD
 
 ## Discussion
 
 - https://groups.google.com/d/msg/rackhd/pW_CDrQlA0U/1Joen0OHBQAJ
+
+Notes from the Core Committers meeting(https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Q):
+* Local user exception - first user needs to be created: Need documentation and possible ease of use improvements around this.
+* list of default privileges need to be established for 2.0 API
+* Creating multiple swagger instances is a challenge, recommend role-based southbound route access control for V2.
+* Tests use their own config file so can disable auth for testing and enable for production.
+* Add authentication specific testing later.
+  - when authentication breaks, only these tests should fail.
+* Need testing for user routes, roles, and privileges.
