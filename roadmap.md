@@ -40,8 +40,8 @@
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[UEFI support|proposal-uefi-support]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
-| [[Ubuntu OS Install|proposal-ubuntu-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
-| [[SLES OS Install|proposal-sles-os-install]] | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
+| [[Ubuntu OS Install|proposal-ubuntu-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
+| [[SLES OS Install|proposal-sles-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[Discovery network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[SSDP Discovery|proposal-ssdp-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2250212) |
