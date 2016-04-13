@@ -53,7 +53,7 @@
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
-| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
+| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] - COMPLETE |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
 
