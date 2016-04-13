@@ -20,3 +20,4 @@
 - Adding SSDP support
 
 # Meeting notes
+- [4/16/2016] (https://github.com/RackHD/RackHD/wiki/4-6-16-Core-Committer-Meeting-notes)
