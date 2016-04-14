@@ -15,9 +15,9 @@
 - Do we want to add northbound Redfish EventService support (or rely exclusively on AMQP pub/sub framework).  
 - How do we want to define northbound Redfish Managers resource (typically associates with things like BMC's or other management subsystems).
 - how do we want to package sku-specific binaries when they are self-contained (do we embed in a new overlay, or do we just download on demand from sku-specific static files?)
+- Adding SSDP support
 - docker support and success criteria
 - any opinions or guidance on anything else in the “unscheduled” work items bucket or other efforts/features that aren’t listed there that you think would add a significant value proposition to RackHD.
-- Adding SSDP support
 
 # Meeting notes
 - [4/16/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
