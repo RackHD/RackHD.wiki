@@ -43,3 +43,7 @@ We'd like to expand that set to include more details about the per port in the d
 
 - document the MIBs used to capture this information and expand the SNMP poller code to capture this data when a switch is discovered
 - document the data format of the telemetry and provide sample data (published via AMQP) into the RackHD docs
+
+## Discussion
+
+- https://groups.google.com/d/msg/rackhd/cm_uT9UuoPY/Z4tkgH9jAwAJ
