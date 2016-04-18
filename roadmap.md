@@ -53,15 +53,12 @@
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] - COMPLETE |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
-| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
-| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 
 ### Unscheduled
 
 | Work Effort | Driving Team| 
 | --- | --- |
+| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
 | [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _unassigned_ |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _unassigned_ |
@@ -78,4 +75,8 @@
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
+| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
+| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[Intel Rack Scale Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
