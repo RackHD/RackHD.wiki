@@ -33,3 +33,12 @@ This proposal covers the goals and efforts required to help achieve greater stab
 ## Discussion
  - "up front test" from Core Committer meeting: https://groups.google.com/d/msg/rackhd/5Ly5mOXT_cI/-C5l5DH2GwAJ
  - footprint test framework efforts: https://groups.google.com/forum/#!topic/rackhd/Qs5rOy49KMo
+
+Update 4/19/16
+ - Preliminary test data collected.  Opened up the following github issues for tracking:
+     - https://github.com/RackHD/RackHD/issues/170 (Complete)
+     - https://github.com/RackHD/RackHD/issues/171
+     - https://github.com/RackHD/RackHD/issues/172
+     - https://github.com/RackHD/RackHD/issues/173
+     - https://github.com/RackHD/RackHD/issues/174
+ - Rerunning continuous functional testing to collect additional data.
