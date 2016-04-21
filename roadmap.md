@@ -58,25 +58,27 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
-| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | _unassigned_ |
-| RackHD in a Network Switch deployment | _unassigned_ |
-| [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _unassigned_ |
-| [[Integration test expansion|proposal-integration-test-expansion]] | _unassigned_ |
-| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _unassigned_ |
-| StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
-| [[node4 by default|proposal-node4-by-default]] | _unassigned_ |
-| [[authentication on by default|proposal-authentication-on-by-default]] | _unassigned_ |
-| InService compute agent install and configuration | _unassigned_ |
-| Windows OS provisioning workflow and examples | _unassigned_ |
-| (optional/configurable) Postgres persistent backend for RackHD | _unassigned_ |
-| Check and Set workflow for all firmware in a hardware SKU | _unassigned_ |
-| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
-| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _unassigned_ |
+| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | _monorail_ |
+| [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _monorail_ |
+| [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
+| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _stryker_ |
+| [[node4 by default|proposal-node4-by-default]] | _monorail_ |
+| [[authentication on by default|proposal-authentication-on-by-default]] | _stryker_ |
+| Windows OS provisioning workflow and examples | _gripen_ |
+| (optional/configurable) Postgres persistent backend for RackHD | _gripen_ |
+| Check and Set workflow for all firmware in a hardware SKU | _gripen_ |
+| [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
+| [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
+| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _gripen_ |
+| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
+| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
+| InService compute agent install and configuration | _unassigned_ |
+| StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
+| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _unassigned_ |
-| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _unassigned_ |
-| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _unassigned_ |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
+| RackHD in a Network Switch deployment | _unassigned_ |
 | [[Intel Rack Scale Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
