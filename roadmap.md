@@ -34,6 +34,7 @@
 | [[UEFI support|proposal-uefi-support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
+| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] - COMPLETE |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
 | [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
 | [[V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
@@ -51,7 +52,6 @@
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
-| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] - COMPLETE |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
 
 ### Unscheduled
