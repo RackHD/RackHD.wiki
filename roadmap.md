@@ -44,7 +44,7 @@
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
-| [[Discovery network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
+| [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[SSDP Discovery|proposal-ssdp-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
@@ -74,6 +74,7 @@
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
+| Cisco UCS workflow tasks | _unassigned_ |         
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | InService compute agent install and configuration | _unassigned_ |
