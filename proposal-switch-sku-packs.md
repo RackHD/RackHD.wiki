@@ -18,4 +18,6 @@ There's a number of switches that we want to have SKU definitions for in order t
 
 ## Discussion
 
-A skupack for the 3172T is in development here: https://github.com/RackHD/on-skupack/tree/master/cisco-nexus-3172T
+@benbp There are some active discussions about the concept of skupack inheritance, which were in large part inspired by some of the design problems encountered writing SKUs and logic for switch discovery. I would say that part of the success criteria for this should be linked to the progress of those discussions (i.e. generic Cisco skupack + model-specific skupacks that inherit from it).
+
+Also, a skupack for the 3172T (but generally applicable to other NXOS/Nexus switches other than boot filenames) is in development here: https://github.com/RackHD/on-skupack/tree/master/cisco-nexus-3172T
