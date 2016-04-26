@@ -65,6 +65,7 @@
 | [[node4 by default|proposal-node4-by-default]] | _monorail_ |
 | [[authentication on by default|proposal-authentication-on-by-default]] | _stryker_ |
 | [[Switch SKU Packs|proposal-switch-sku-packs]] | _unassigned_ |
+| [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _unassigned_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | _gripen_ |
 | (optional/configurable) Postgres persistent backend for RackHD | _gripen_ |
 | Check and Set workflow for all firmware in a hardware SKU | _gripen_ |
