@@ -15,3 +15,7 @@ Systems consuming data from RackHD would like to have specific notifications to 
 - alerts should be documented in the RackHD documentation including example content of the AMQP data
 
 ## API
+
+## Notes
+
+A skupack for the 3172T is in development here: https://github.com/RackHD/on-skupack/tree/master/cisco-nexus-3172T
