@@ -18,3 +18,4 @@ There's a number of switches that we want to have SKU definitions for in order t
 
 ## Discussion
 
+A skupack for the 3172T is in development here: https://github.com/RackHD/on-skupack/tree/master/cisco-nexus-3172T
