@@ -60,7 +60,7 @@
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
-| [[node4 by default|proposal-node4-by-default]] | _monorail_ |
+| [[node4 by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | _gripen_ |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _gripen_ |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
