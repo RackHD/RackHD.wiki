@@ -44,7 +44,6 @@
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
-| [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[SSDP Discovery|proposal-ssdp-discovery]] | [gripen](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
@@ -57,6 +56,7 @@
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
+| [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
