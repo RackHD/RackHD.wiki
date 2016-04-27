@@ -49,34 +49,35 @@
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
-| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
-| [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
-| [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
+| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | _monorail_ |
+| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _stryker_ |
+| [[Switch SKU Packs|proposal-switch-sku-packs]] | _unassigned_ |
+| [[authentication on by default|proposal-authentication-on-by-default]] | _stryker_ |
+| [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _unassigned_ |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
+| [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
+| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
+| [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
+| [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
+| [[node4 by default|proposal-node4-by-default]] | _monorail_ |
+| [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | _gripen_ |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _gripen_ |
+| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
+| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
+| [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _monorail_ |
+| (optional/configurable) Postgres persistent backend for RackHD | _gripen_ |
+| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
+| Check and Set workflow for all firmware in a hardware SKU | _gripen_ |
+
 
 ### Unscheduled
 
 | Work Effort | Driving Team| 
 | --- | --- |
-| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | _monorail_ |
-| [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _monorail_ |
-| [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
-| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _stryker_ |
-| [[node4 by default|proposal-node4-by-default]] | _monorail_ |
-| [[authentication on by default|proposal-authentication-on-by-default]] | _stryker_ |
-| [[Switch SKU Packs|proposal-switch-sku-packs]] | _unassigned_ |
-| [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _unassigned_ |
-| [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | _gripen_ |
-| (optional/configurable) Postgres persistent backend for RackHD | _gripen_ |
-| Check and Set workflow for all firmware in a hardware SKU | _gripen_ |
-| [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
-| [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
-| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _gripen_ |
-| [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
-| [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | Cisco UCS workflow tasks | _unassigned_ |         
+| [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
+| [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | InService compute agent install and configuration | _unassigned_ |
