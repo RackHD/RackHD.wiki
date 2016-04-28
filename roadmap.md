@@ -57,6 +57,7 @@
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
+| ... | ... |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
