@@ -55,9 +55,8 @@
 | [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _unassigned_ |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
-| [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
@@ -66,6 +65,7 @@
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
 | [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _monorail_ |
+| [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | (optional/configurable) Postgres persistent backend for RackHD | _gripen_ |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
 | Check and Set workflow for all firmware in a hardware SKU | _gripen_ |
