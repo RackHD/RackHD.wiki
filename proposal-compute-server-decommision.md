@@ -14,7 +14,7 @@ When secure erase tasks are available, we would like to have a workflow option t
  - the workflow should wipe all existing drives of data
    - leveraging secure erase if enabled
    - simply erasing the drives if not, including removing any software raid details and disk partitions
-   - if a RAID controller is available, the logical drives should be ?...
+   - if a RAID controller is available, the logical drives should be left as they are.
  - a single administrative BMC credential should be added or changed with a default of `admin`/`admin`, or leveraging the username/password provided as options to the workflow
    - all other BMC credentials should be removed
  - all pollers for the relevant node should be stopped and removed, and active monitoring ceased
