@@ -56,6 +56,9 @@
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
+| [[Compute server decommission workflow|proposal-compute-server-decommision]] | _unassigned_ |
+| [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] | _unassigned_ |
+| [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] | _unassigned_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
 | ... | ... |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
