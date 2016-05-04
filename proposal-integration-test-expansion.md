@@ -25,6 +25,15 @@ Our near term goals will be to measure our coverage in concrete terms of the API
 - Drive to consensus with core committers our testing processes and gates, document that into our online development guide, and expectations for developer interactions as we grow those environments.
 - document how to set up the testing environment so that the system can be replicated by individual contributors or external vendors with only access to the open source collateral.
 - identify what systems can be used or created to host tracking of ongoing development metrics related to testing such as code coverage, footprint benchmarks, and test status and propose relevant projects for future work.
+- Review the RackHD Continuous Integration spec that was created at the time RackHD was open sourced (https://github.com/RackHD/RackHD/wiki/RackHD-Continuous-Integration). Several features have been completed, some remain to be supported.  Analyze what is available to date and if it should be leveraged and/or expanded upon.  Major categories to be reviewed are: 
+  - Pull Request Quality Gates
+    - checks are required to run without error prior to request being committed to the master branch.
+  - Integration Test
+    - all quality gate steps plus additional developed and maintained functional tests available outside of the smoke test step.
+  - Regression Test
+    - a less frequent but more comprehensive test stage that is built and executed in a way to identify product regressions.
+  - Deployment
+
 
 ## API
 
