@@ -49,30 +49,30 @@
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | _monorail_ |
-| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | _stryker_ |
-| [[Switch SKU Packs|proposal-switch-sku-packs]] | _unassigned_ |
-| [[authentication on by default|proposal-authentication-on-by-default]] | _stryker_ |
+| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
+| [[Switch SKU Packs|proposal-switch-sku-packs]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477983) |
+| [[authentication on by default|proposal-authentication-on-by-default]] | [stryker] (https://www.pivotaltracker.com/projects/1496834/epics/2464539) |
 | [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _unassigned_ |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
-| [[Compute server decommission workflow|proposal-compute-server-decommision]] | _unassigned_ |
-| [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] | _unassigned_ |
+| [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
+| [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477991) |
 | [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] | _unassigned_ |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | _unassigned_ |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
 | ... | ... |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
-| [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | _gripen_ |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | _gripen_ |
+| [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
 | [[Docker deployment with Clair scanning for security|proposal-docker-deployment-with-clair-scanning]] | _monorail_ |
 | [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
-| (optional/configurable) Postgres persistent backend for RackHD | _gripen_ |
+| (optional/configurable) Postgres persistent backend for RackHD | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
-| Check and Set workflow for all firmware in a hardware SKU | _gripen_ |
+| Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
 
 
 ### Unscheduled
