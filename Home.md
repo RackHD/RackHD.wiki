@@ -3,7 +3,11 @@
 * [Project Overview](https://github.com/RackHD/RackHD/blob/master/README.md)
   * [Build/Code Status](http://rackhd.readthedocs.org/en/latest/repositories.html#repositories-status)
   * [Core Committer Team](http://rackhd.readthedocs.org/en/latest/contributing.html#core-committer-team)
-* [Documentation](http://rackhd.readthedocs.org/)
-  * [Development Guide](http://rackhd.readthedocs.org/en/latest/devguide/index.html)
+
+* [RackHD Continuous Integration](https://github.com/RackHD/RackHD/wiki/RackHD-Continuous-Integration)
+
+* [Documentation](http://rackhd.readthedocs.io/)
+  * [User's Guide](http://rackhd.readthedocs.io/en/latest/rackhd/index.html)
+  * [Development Guide](http://rackhd.readthedocs.io/en/latest/devguide/index.html)
 * [Issues/Buglist](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3ARackHD)
 * [[Roadmap|roadmap]]
