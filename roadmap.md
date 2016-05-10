@@ -68,7 +68,7 @@
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
-| [[Docker deployment with security scanning for security|proposal-docker-deployment-with-security-scanning]] | _monorail_ |
+| [[Docker deployment with security scanning|proposal-docker-deployment-with-security-scanning]] | _monorail_ |
 | [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
 | (optional/configurable) Postgres persistent backend for RackHD | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
