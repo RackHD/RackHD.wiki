@@ -3,6 +3,7 @@
 * [Project Overview](https://github.com/RackHD/RackHD/blob/master/README.md)
   * [Build/Code Status](http://rackhd.readthedocs.org/en/latest/repositories.html#repositories-status)
   * [Core Committer Team](http://rackhd.readthedocs.org/en/latest/contributing.html#core-committer-team)
+    * [[Core Committer Meetings|Core-Committer-Meeting]]
 
 * [RackHD Continuous Integration](https://github.com/RackHD/RackHD/wiki/RackHD-Continuous-Integration)
 
