@@ -10,7 +10,9 @@ We have received multiple requests to run RackHD as a series of docker container
 
 - Add documentation on conventions and how we build our docker images for RackHD
 - Create tests that stand up Docker and run existing integration tests against that instance to validate it
-- Investigate and enable Clair (https://github.com/coreos/clair) vulnerability scanning for the RackHD docker images
+- Investigate Clair (https://github.com/coreos/clair) vulnerability scanning for the RackHD docker images
+- Investigate Nautilus (https://blog.docker.com/2016/05/docker-secure-scanning/) vulnerability scanning for the RackHD docker images
+- Determine a security scanning technology to use, document how to use it, and enable it within automated CI with the open source project
 - publish community "RackHD" docker images to Docker Hub, updating on merges into master or 'releases' from RackHD
 
 ## API
