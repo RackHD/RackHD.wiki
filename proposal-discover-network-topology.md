@@ -17,11 +17,12 @@ that show what compute servers are connected to what switches, and at which port
 * a mechanism that will capture needed data from a top-of-rack switch and combine
   it with lldp catalogs or node data where available to create or amend the
   underlying data to expose the topology connections.
-* To be able to unplug one of those physical cables and have this mechanism
-  update the topology correctly
-* To be able to plug in a physical cable adding a second, independent network
-  connection between compute node and switch, and have that connection be
-  represented in the topology
+  * leverage in-service with switch client communications to receive and update this information
+  * To be able to unplug one of those physical cables and have this mechanism
+    update the topology correctly
+  * To be able to plug in a physical cable adding a second, independent network
+    connection between compute node and switch, and have that connection be
+    represented in the topology
 * REST resource API outputs with the V2 API that show the linkages using the
   relationship structure pattern defined in V2 API
 * Defined/documented events on the AMQP bus that get sent when a topology is
