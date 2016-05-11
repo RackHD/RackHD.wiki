@@ -42,3 +42,12 @@ Update 4/19/16
      - https://github.com/RackHD/RackHD/issues/173
      - https://github.com/RackHD/RackHD/issues/174
  - Rerunning continuous functional testing to collect additional data.
+
+Update 5/11/16
+ - Data continues to be collected. Tracking github issues and status: 
+     - https://github.com/RackHD/RackHD/issues/170 (Complete)
+     - https://github.com/RackHD/RackHD/issues/171 (Complete)
+     - https://github.com/RackHD/RackHD/issues/172 (Complete)
+     - https://github.com/RackHD/RackHD/issues/173 (possibly no longer an issue, considering closing this issue after larger sample set is collected)
+     - https://github.com/RackHD/RackHD/issues/174
+     - https://github.com/RackHD/RackHD/issues/203 (possibly no longer an issue, considering closing this issue after larger sample set is collected)
