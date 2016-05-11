@@ -10,10 +10,13 @@ Intel and AMI based BMC's all (apparently) support and expose a service beacon u
 ## Goals
 
 - Investigate the specifics of what intel and AMI BMC's present via SSDP
-- Enable an SSDP listener for the RackHD system that leverages this discovery mechanism to identify BMC's on a given network
-- Leverage that into creating nodes for BMC's "discovered" on that network if BMC access can be verified
-- Support the use of a set of possible username/password combinations in a configuration file to attempt to access the BMCs found via SSDP discovery
-- Invoke a "passive discovery" process that adds catalog information to the node using BMC/IPMI only access as a default to this workflow process
-- Support an option for an additional discovery workflow to be invoked that will PXE boot the relevant node for cataloging and SKU identification
+- Advertise RackHD API services through SSDP
+  - Each northbound API service should advertise itself using the standard Simple Service Discovery Protocol (SSDP).
+    - RackHD 1.1 API
+    - RackHD 2.0 API
+    - Redfish 1.0 API
+- Search and Discover advertised SSDP services.
+  - Write controller to handle SSDP/uPnP advertisements.  For BMC that advertises itself, gather service information, create necessary lookup entries, nodes, and trigger discovery workflows using service information (access BMC out-of-band, set PXE boot device, reset compute host, etc.).
+  - Using Intel/AMI based BMC's that support SSDP/uPnP,  validate SSDP controller can search and find their USN (unique service number) and handle advertisement. 
 
 ## API
