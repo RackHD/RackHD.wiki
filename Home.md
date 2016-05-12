@@ -10,5 +10,7 @@
 * [Documentation](http://rackhd.readthedocs.io/)
   * [User's Guide](http://rackhd.readthedocs.io/en/latest/rackhd/index.html)
   * [Development Guide](http://rackhd.readthedocs.io/en/latest/devguide/index.html)
+  * [How-To Articles](https://github.com/RackHD/RackHD/wiki/RackHD-How-To-Articles)
+
 * [Issues/Buglist](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3ARackHD)
 * [[Roadmap|roadmap]]
