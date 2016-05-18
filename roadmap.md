@@ -45,7 +45,7 @@
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[SSDP uPNP Support|proposal-ssdp-upnp-support]] | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2493387) |
-| [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
+| [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
