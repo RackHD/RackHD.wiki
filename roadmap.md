@@ -69,7 +69,7 @@
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
 | [[Docker deployment with security scanning|proposal-docker-deployment-with-security-scanning]] | _monorail_ |
-| [[Discover network topology|proposal-discover-network-topology]] | [stryker](https://www.pivotaltracker.com/epic/show/2250200) |
+| [[Discover network topology|proposal-discover-network-topology]] | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2517789) |
 | (optional/configurable) Postgres persistent backend for RackHD | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
 | Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
