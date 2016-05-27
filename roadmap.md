@@ -90,3 +90,4 @@
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
 | [[Intel Rack Scale Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
+| [[Task Schema | proposal Task Schema]] |  maglev |
