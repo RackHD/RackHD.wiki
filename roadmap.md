@@ -39,7 +39,7 @@
 | [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
-| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev](https://www.pivotaltracker.com/epic/show/2256788) |
+| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] | [maglev] - COMPLETE(https://www.pivotaltracker.com/epic/show/2256788) |
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
