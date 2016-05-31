@@ -1,4 +1,5 @@
 # Topic Backlog
+- **@benbp**: Thoughts about setting a precedent for closing stale github issues when there is no response from the issue creator.
 - **@yyscamper**: The new proposal [Add JSON-Schema to Assist Task Validation & Annotation](https://groups.google.com/forum/#!topic/rackhd/_T0jR3r79cM)
 - **@brianparry**: Stryker team is working on OBMs as their own resource with one-to-many association with node model.  This *may* be disruptive to existing installations.  I'd like to discuss how we should handle incompatible changes to the data model.
 - **@brianparry**: Discuss [issue 242] (https://github.com/RackHD/RackHD/issues/242)
