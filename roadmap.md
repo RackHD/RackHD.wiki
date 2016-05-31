@@ -35,8 +35,8 @@
 | [[Ubuntu OS Install|proposal-ubuntu-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
 | [[SLES OS Install|proposal-sles-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
 | [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] - COMPLETE |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
-| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
-| [[Inband Management|proposal-inband_management]] |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
+| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
+| [[Inband Management|proposal-inband_management]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
 | [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] - COMPLETE | [maglev] (https://www.pivotaltracker.com/epic/show/2256788) |
