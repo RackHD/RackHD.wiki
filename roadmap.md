@@ -89,5 +89,5 @@
 | CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
-| [[Intel Rack Scale Architecture discovery and alignment|proposal-intel-rsa-investigation]] |  _unassigned_ |
+| [[Intel Rack Scale Design discovery and alignment|proposal-intel-rsd-investigation]] |  _unassigned_ |
 | [[Task Schema | proposal Task Schema]] |  maglev |
