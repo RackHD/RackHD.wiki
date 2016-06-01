@@ -60,7 +60,11 @@
 | [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477991) |
 | [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] | _maglev_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
-| ... | ... |
+
+### Q3
+
+| Work Effort | Driving Team| 
+| --- | --- |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
@@ -73,7 +77,7 @@
 | (optional/configurable) Postgres persistent backend for RackHD | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
 | Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
-
+| ... | ... |
 
 ### Unscheduled
 
