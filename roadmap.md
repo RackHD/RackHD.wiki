@@ -41,7 +41,7 @@
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] - COMPLETE | [maglev] (https://www.pivotaltracker.com/epic/show/2256788) |
 | [[Platform-A discovery|proposal-platformA-discovery-support]] | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
-| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
+| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[SSDP uPNP Support|proposal-ssdp-upnp-support]] | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2493387) |
