@@ -53,7 +53,7 @@
 | [[Switch SKU Packs|proposal-switch-sku-packs]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477983) |
 | [[authentication on by default|proposal-authentication-on-by-default]] | [stryker] (https://www.pivotaltracker.com/projects/1496834/epics/2464539) |
 | [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _maglev_ |
-| [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] | gripen |
+| [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] - COMPLETE | gripen |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
