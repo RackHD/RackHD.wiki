@@ -84,14 +84,12 @@
 | Work Effort | Driving Team| 
 | --- | --- |
 | Cisco UCS workflow tasks | _unassigned_ |         
+| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
+| [[Intel Rack Scale Design discovery and alignment|proposal-intel-rsd-investigation]] |  _unassigned_ |
+| [[Task Schema | proposal Task Schema]] |  maglev |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
-| InService compute agent install and configuration | _unassigned_ |
-| StatsD metrics on south-bound interface to collect & unify telemetry | _unassigned_ |
-| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
-| [[Intel Rack Scale Design discovery and alignment|proposal-intel-rsd-investigation]] |  _unassigned_ |
-| [[Task Schema | proposal Task Schema]] |  maglev |
