@@ -51,7 +51,7 @@
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
 | [[Switch SKU Packs|proposal-switch-sku-packs]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477983) |
-| [[authentication on by default|proposal-authentication-on-by-default]] | [stryker] (https://www.pivotaltracker.com/projects/1496834/epics/2464539) |
+| [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
 | [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _maglev_ |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] - COMPLETE | gripen |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
