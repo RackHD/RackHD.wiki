@@ -9,3 +9,33 @@
 - [5/12/2016] (https://groups.google.com/forum/#!topic/rackhd/9BmA4Bvfg20)
 - [6/1/2016] (https://groups.google.com/forum/#!topic/rackhd/kXVSHrCdoX8)
 - [6/15/2016] (https://groups.google.com/forum/#!topic/rackhd/ilrGFL98krk)
+
+# Upcoming agenda items
+
+Specs to review/discuss:
+
+- https://github.com/RackHD/RackHD/wiki/proposal-authentication-on-by-default
+
+- https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
+
+- https://github.com/RackHD/RackHD/wiki/proposal-windows-server-2012-OS-install
+
+- https://github.com/RackHD/RackHD/wiki/proposal-centos-based-microkernel
+
+- TBD: SKU pack loading at build time
+
+There’s also a need coming up for container-build-time or
+OVA-creation-time preloading of SKU packs that we don’t have a spec for yet.
+Jim Turnquist was talking to me about the needs on 6/10, is on PTO week of 6/13, so it's coming, but don't know status yet of the ask/specific needs.
+
+- https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
+
+There’s a lot of dancing around CI for RackHD - and it’s time to talk about the longer
+vision for RackHD in regards to releases, testing, and what “stakes in the sand”
+we should be considering for RackHD as an open source technology.
+
+- UCS Support
+
+There’s more circling around out there that hasn’t landed in terms of specific needs,
+use cases, or what needs to be accomodated. UCS compute server efforts and validation
+work are most likely, but also potentially some means of integrating with and leveraging UCS Director.
