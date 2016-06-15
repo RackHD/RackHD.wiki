@@ -34,7 +34,7 @@ There’s a lot of dancing around CI for RackHD - and it’s time to talk about 
 vision for RackHD in regards to releases, testing, and what “stakes in the sand”
 we should be considering for RackHD as an open source technology.
 
-- UCS Support
+- TBD: UCS Support
 
 There’s more circling around out there that hasn’t landed in terms of specific needs,
 use cases, or what needs to be accomodated. UCS compute server efforts and validation
