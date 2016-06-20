@@ -14,7 +14,7 @@
 
 Specs to review/discuss:
 - https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
-  - include Joel &/or Zach for this?
+  - include Joel for discussion here
 
 - TBD: SKU pack loading at build time
 
