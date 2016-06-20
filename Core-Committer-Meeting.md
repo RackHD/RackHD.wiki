@@ -12,6 +12,8 @@
 
 # Upcoming agenda items
 
+## Next Meeting 6/29/2016
+
 Specs to review/discuss:
 - https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
   - include Joel for discussion here
