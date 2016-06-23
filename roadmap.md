@@ -93,3 +93,4 @@
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
+| [[Event Notification: Heartbeat|RackHD-Heartbeat-Event]] | _gripen/stryker_ |
