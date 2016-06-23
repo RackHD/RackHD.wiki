@@ -1,4 +1,5 @@
 # Topic Backlog
+- Password redaction and encryption.
 - any opinions or guidance on anything else in the “unscheduled” work items bucket or other efforts/features that aren’t listed there that you think would add a significant value proposition to RackHD.
 
 # Meeting notes
