@@ -65,7 +65,6 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
-| [[High Availability|proposal-high-availability]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2585503) |
 | [[Event Notification: Heartbeat|RackHD-Heartbeat-Event]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2585407) |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
