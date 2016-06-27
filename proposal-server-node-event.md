@@ -7,7 +7,7 @@ A new requirement was generated to extend RackHD AMQP based event notification m
 
 ## Goal
 * For nodes getting “created” - at least 3 events are desired, reflecting different levels of information being available about the node
-** An event triggered/sent when a node exists and has at least 1 catalog
+*** An event triggered/sent when a node exists and has at least 1 catalog
 ** An event triggered/sent when a node exists and has OBM settings defined on the node
 ** An event triggered/sent when a node exists and has a SKU assigned to it, regardless of which SKU
 * For nodes getting “removed” - 1 event when a node is deleted from the database via the API and that deletion has been “successful”
