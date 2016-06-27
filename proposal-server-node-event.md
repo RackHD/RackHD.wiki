@@ -1,8 +1,8 @@
-# Background
+## # Background
 
 A new requirement was generated to extend RackHD AMQP based event notification mechanism to include notifications when a new server node is added or removed. This mechanism could avoid having to poll for changes in the infrastructure using RESTful API calls.
 
-# Success Criteria
+## # Success Criteria
 • For nodes getting “created” - at least 3 events are desired, reflecting different levels of information being available about the node
 	○ An event triggered/sent when a node exists and has at least 1 catalog
 	○ An event triggered/sent when a node exists and has OBM settings defined on the node
@@ -12,4 +12,4 @@ A new requirement was generated to extend RackHD AMQP based event notification m
 • No specific data was pre-specified in the payload, but presumably should include that this data is available as apprepriate
 • The data format, exchange, and topics should all be documented in the RackHD User’s Guide and include an example of the AMQP event contents
 
-# API
+## # API
