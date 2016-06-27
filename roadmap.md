@@ -65,6 +65,7 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
+| [[Neighborhood Topology | proposal-neighborhood-physical-topology]] | _monorail_ |
 | [[Photon OS Install | proposal-photon-os-install]] | _maglev_ |
 | [[Event Notification: Server Node | proposal-server-node-event]] | _maglev_ |
 | [[Event Notification: Switch Node | proposal-switch-node-event]] | _maglev_ |
@@ -72,7 +73,7 @@
 | [[Event Notification: Server Power State Change|Proposal-Server-Power-State-Change-Event]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2604471) |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
-| [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
+| [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] - COMPLETE | _monorail_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
