@@ -66,6 +66,7 @@
 | Work Effort | Driving Team| 
 | --- | --- |
 | [[Event Notification: Heartbeat|RackHD-Heartbeat-Event]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2585407) |
+| [[Event Notification: Server Node | proposal-server-node-event]] | _maglev_ |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] | _monorail_ |
