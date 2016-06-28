@@ -17,3 +17,14 @@ The Panduit smart-rack supports additional sensors
 - add additional workflow support if needed to capture and parse data
 
 ## API
+
+## Notes
+
+Development summary of this proposal: 
+  - Individual outlet state (on/off) was supported prior to development efforts on this proposal.
+  - Temp sensors was developed as part of this proposal.
+  - Humidity sensor was developed as part of this proposal.
+  - Door contact state was developed as part of this proposal.
+  - Door lock state was not developed as part of this proposal.  There is no lock status info in Panduit.
+
+
