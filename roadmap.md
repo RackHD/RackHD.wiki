@@ -47,6 +47,8 @@
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
 | [[Switch SKU Packs|proposal-switch-sku-packs]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477983) |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] - COMPLETE | gripen |
+| [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] - COMPLETE | _monorail_ |
+| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
 | ... | ... |
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
@@ -73,9 +75,7 @@
 | [[Event Notification: Rack Node | proposal-rack-events-notification]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2635551) |
 | [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
-| [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] - COMPLETE | _monorail_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
 | [[Docker deployment with security scanning|proposal-docker-deployment-with-security-scanning]] | _monorail_ |
