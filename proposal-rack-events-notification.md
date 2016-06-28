@@ -13,7 +13,7 @@ The work here is a follow on to ORFS-255 which gives the capability to manually 
 
 ## Dependency
 
-For the new alerts to be tested and used we first need the capability to add and remove rack nodes from the system which will provided by the functionality in ORFS-255.
+For the new alerts to be tested and used we first need the capability to add and remove rack nodes from the system which will provided by this
 
 ## Discussion
 
