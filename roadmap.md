@@ -47,7 +47,7 @@
 | [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
 | [[Switch SKU Packs|proposal-switch-sku-packs]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477983) |
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] - COMPLETE | gripen |
-
+| ... | ... |
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
