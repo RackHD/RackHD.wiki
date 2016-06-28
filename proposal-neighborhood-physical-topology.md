@@ -13,7 +13,7 @@ The goal here is around creating a hierarchy of nodes within the system starting
 
 ## Dependency
 
-The goals in this ORFS have work items in it that are dependent on another ORFS.  Specifically the work around automatically creating the relationship between switch nodes and compute nodes when compute nodes are discovered and cataloged is contained within ORFS-152: https://hwjiraprd01.corp.emc.com/browse/ORFS-152
+The goals in this ORFS have work items in it that are dependent on another ORFS.  Specifically the work around automatically creating the relationship between switch nodes and compute nodes when compute nodes are discovered and cataloged is contained here: https://github.com/RackHD/RackHD/wiki/proposal-discover-network-topology
 
 ## API
 
