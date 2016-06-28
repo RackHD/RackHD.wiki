@@ -30,6 +30,7 @@ Jim Turnquist was talking to me about the needs on 6/10, is on PTO week of 6/13,
 - https://github.com/RackHD/RackHD/wiki/proposal-centos-based-microkernel
 
 - https://github.com/RackHD/RackHD/wiki/proposal-authentication-on-by-default
+  - https://groups.google.com/d/msg/rackhd/vIt8aWBh2ZA/koZmCWYsAwAJ 
 
 - https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
 
@@ -42,3 +43,6 @@ we should be considering for RackHD as an open source technology.
 There’s more circling around out there that hasn’t landed in terms of specific needs,
 use cases, or what needs to be accommodated. UCS compute server efforts and validation
 work are most likely, but also potentially some means of integrating with and leveraging UCS Director.
+
+- multi PR validation proposal (Alan Wei)
+  - https://groups.google.com/d/msg/rackhd/9PbSIMGXJZo/1VTfV2adAwAJ
