@@ -38,8 +38,8 @@ vision for RackHD in regards to releases, testing, and what “stakes in the san
 we should be considering for RackHD as an open source technology.
 
 - redaction and secrets
-  - question of where to handle from @davidjohnblodgett
-  - secrets from base model setup per @brianparry at  https://github.com/RackHD/on-core/pull/164
+  - question of where to handle from @davidjohnblodgett https://github.com/RackHD/on-http/pull/338
+  - secrets from base model setup per @brianparry at https://github.com/RackHD/on-core/pull/164
 
 - TBD: UCS Support
 
