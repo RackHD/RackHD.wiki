@@ -10,14 +10,18 @@
 - [5/12/2016] (https://groups.google.com/forum/#!topic/rackhd/9BmA4Bvfg20)
 - [6/1/2016] (https://groups.google.com/forum/#!topic/rackhd/kXVSHrCdoX8)
 - [6/15/2016] (https://groups.google.com/forum/#!topic/rackhd/ilrGFL98krk)
+- [6/28/2016] ()
 
 # Upcoming agenda items
 
-## Next Meeting 6/28/2016
+## Next Meeting 7/13/2016
 
 Specs to review/discuss:
 - https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
   - include Zack for discussion here
+  - specific follow up:
+    - Brian suggesting use of per-model backend storage selection, and updating testing to accomodate
+    - Migration efforts - switching from MongoID to UUID in reference cases, include with OBM migration effort, and how to handle migrations like this in general in the future 
 
 - TBD: SKU pack loading at build time
 
@@ -25,12 +29,7 @@ There’s a need coming up for container-build-time or
 OVA-creation-time preloading of SKU packs that we don’t have a spec for yet.
 Jim Turnquist was talking to me about the needs on 6/10, is on PTO week of 6/13, so it's coming, but don't know status yet of the ask/specific needs.
 
-- https://github.com/RackHD/RackHD/wiki/proposal-windows-server-2012-OS-install
-
 - https://github.com/RackHD/RackHD/wiki/proposal-centos-based-microkernel
-
-- https://github.com/RackHD/RackHD/wiki/proposal-authentication-on-by-default
-  - https://groups.google.com/d/msg/rackhd/vIt8aWBh2ZA/koZmCWYsAwAJ 
 
 - https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
 
