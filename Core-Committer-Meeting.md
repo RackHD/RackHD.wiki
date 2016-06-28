@@ -37,6 +37,10 @@ There’s a lot of dancing around CI for RackHD - and it’s time to talk about 
 vision for RackHD in regards to releases, testing, and what “stakes in the sand”
 we should be considering for RackHD as an open source technology.
 
+- redaction and secrets
+  - question of where to handle from @davidjohnblodgett
+  - secrets from base model setup per @brianparry at  https://github.com/RackHD/on-core/pull/164
+
 - TBD: UCS Support
 
 There’s more circling around out there that hasn’t landed in terms of specific needs,
@@ -51,3 +55,5 @@ work are most likely, but also potentially some means of integrating with and le
 
 - task schema URI routes
   - https://groups.google.com/forum/#!topic/rackhd/_x2YOkhOloE
+
+- unused configuration files (RackHD bug - https://github.com/RackHD/RackHD/issues/285)
