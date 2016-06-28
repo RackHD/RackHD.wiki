@@ -45,3 +45,9 @@ work are most likely, but also potentially some means of integrating with and le
 
 - multi PR validation proposal (Alan Wei)
   - https://groups.google.com/d/msg/rackhd/9PbSIMGXJZo/1VTfV2adAwAJ
+
+- proposal to add "state" and "obmstate" to models for nodes
+  - https://groups.google.com/forum/#!topic/rackhd/EcAIRdVx42E
+
+- task schema URI routes
+  - https://groups.google.com/forum/#!topic/rackhd/_x2YOkhOloE
