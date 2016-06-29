@@ -96,7 +96,6 @@
 | [[Task Schema | proposal Task Schema]] |  maglev |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
-| Asynchronous microkernel command support |  [monorail](https://www.pivotaltracker.com/epic/show/2242354) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
