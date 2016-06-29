@@ -6,26 +6,6 @@
 
 ## 2016 Stack Rank
 
-### Q1
-
-| Work Effort | Driving Team| 
-| --- | --- |
-| [[SKU Packs|proposal-sku-packs]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2244710) |
-| [[Integration Testing|proposal-integration-testing]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2240790) |
-| [[HTTP Proxy in on-http|proposal-http-proxy-functionality]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242442) |
-| [[Technical Debt: on-dhcp-proxy|proposal-on-dhcp-proxy-debt]] - COMPLETE | [stryker](https://www.pivotaltracker.com/epic/show/2250198) |
-| [[Mock Service Testing|proposal-mock-service-testing]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242380) |
-| [[IPMI Poller Improvements|proposal-ipmi-poller-improvements]] - COMPLETE | stryker |
-| [[V1.1 API Authentication|proposal-v1.1-api-authentication]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2242464) |
-| [[Redish 1.0 API view into RackHD|proposal-redfish-1.0-support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2284467) |
-| [[RACADM Support|proposal-racadm-support]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2256824) |
-| [[Platform-H SKU Pack|proposal-platform-H-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2384349) |
-| [[Workflow Fault Tolerance|proposal-workflow-ha]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242370) |
-| [[Redfish Discovery|proposal-redfish-discovery]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332071) |
-| [[Node Tagging|proposal-node-tagging]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250184) |
-| [[Workflow Automation Updates to set BMC|proposal-workflow-automation-updates]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2250190) |
-
-
 ### Q2
 
 
