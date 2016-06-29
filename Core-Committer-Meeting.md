@@ -57,3 +57,9 @@ work are most likely, but also potentially some means of integrating with and le
   - https://groups.google.com/forum/#!topic/rackhd/_x2YOkhOloE
 
 - unused configuration files (RackHD bug - https://github.com/RackHD/RackHD/issues/285)
+
+- multi-PR quality gate mechanism
+  - https://groups.google.com/forum/#!topic/rackhd/9PbSIMGXJZo
+
+- docker-ized microkernel
+  - https://groups.google.com/forum/#!topic/rackhd/cSYYxhtPWY0
