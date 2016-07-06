@@ -13,7 +13,8 @@ The goal here is around creating relationships between nodes within the system s
 
 ## Dependency
 
-The goals in this ORFS have work items in it that are dependent on another ORFS.  Specifically the work around manually creating and removing nodes of type "rack".
+The goals in this ORFS have work items in it that are dependent on another ORFS.  Specifically the work around manually creating and removing nodes of type "rack". The proposal for that work is contained here:
+https://github.com/RackHD/RackHD/wiki/proposal-passively-add-remove-a-rack-node
 
 ## API
 
