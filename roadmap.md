@@ -47,6 +47,7 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
+| [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
 | [[Neighborhood Topology | proposal-neighborhood-physical-topology]] | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
 | [[Photon OS Install | proposal-photon-os-install]] | _maglev_ |
 | [[Event Notification: Server Node | proposal-server-node-event]] | _maglev_ |
