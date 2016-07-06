@@ -32,7 +32,7 @@
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
 | ... | ... |
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
-| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
+| [[Per port switch telemetry|proposal-per-port-switch-telemetry]] - COMPLETE | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
 | [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
 | [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _maglev_ |
