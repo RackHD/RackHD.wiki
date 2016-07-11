@@ -1,4 +1,5 @@
 # Topic Backlog
+- Discuss potential Swagger vulnerability: [CVE-2016-5641] (https://community.rapid7.com/community/infosec/blog/2016/06/23/r7-2016-06-remote-code-execution-via-swagger-parameter-injection-cve-2016-5641)
 - Password redaction and encryption.
 - any opinions or guidance on anything else in the “unscheduled” work items bucket or other efforts/features that aren’t listed there that you think would add a significant value proposition to RackHD.
 
