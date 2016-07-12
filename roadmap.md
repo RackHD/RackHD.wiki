@@ -39,7 +39,7 @@
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] | _maglev_ |
-| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
+| [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
 | [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
 | [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477991) |
 
