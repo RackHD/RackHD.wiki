@@ -2,27 +2,17 @@
 
 ## Next Meeting 7/13/2016
 
-- Discuss potential Swagger vulnerability: [CVE-2016-5641] (https://community.rapid7.com/community/infosec/blog/2016/06/23/r7-2016-06-remote-code-execution-via-swagger-parameter-injection-cve-2016-5641)
-
 - Password redaction and encryption.
-  - question of where to handle from @davidjohnblodgett https://github.com/RackHD/on-http/pull/338
-  - secrets from base model setup per @brianparry at https://github.com/RackHD/on-core/pull/164
+  - multiple mechanisms in place today - recommend that we talk about what's there and refine to a single solution
 
-Specs to review/discuss:
+Follow up - plug-able back end work:
 - https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
   - include Zack for discussion here
   - specific follow up:
     - Brian suggesting use of per-model backend storage selection, and updating testing to accomodate
     - Migration efforts - switching from MongoID to UUID in reference cases, include with OBM migration effort, and how to handle migrations like this in general in the future 
 
-- multi PR validation proposal (Alan Wei)
-  - https://groups.google.com/d/msg/rackhd/9PbSIMGXJZo/1VTfV2adAwAJ
-
 - https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
-
-There’s a lot of dancing around CI for RackHD - and it’s time to talk about the longer
-vision for RackHD in regards to releases, testing, and what “stakes in the sand”
-we should be considering for RackHD as an open source technology.
 
 - proposal to add "state" and "obmstate" to models for nodes
   - https://groups.google.com/forum/#!topic/rackhd/EcAIRdVx42E
@@ -49,3 +39,4 @@ we should be considering for RackHD as an open source technology.
 - [6/1/2016] (https://groups.google.com/forum/#!topic/rackhd/kXVSHrCdoX8)
 - [6/15/2016] (https://groups.google.com/forum/#!topic/rackhd/ilrGFL98krk)
 - [6/28/2016] (https://groups.google.com/forum/#!topic/rackhd/rK9z8lpgwKE)
+- [7/13/2016] (https://groups.google.com/forum/#!topic/rackhd/A6fZOVRlccM)
