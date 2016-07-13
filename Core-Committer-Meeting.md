@@ -25,15 +25,8 @@ Follow up - plug-able back end work:
 - task schema URI routes
   - https://groups.google.com/forum/#!topic/rackhd/_x2YOkhOloE
 
-- https://github.com/RackHD/RackHD/wiki/proposal-centos-based-microkernel
-
 - unused configuration files (RackHD bug - https://github.com/RackHD/RackHD/issues/285)
 
-- multi-PR quality gate mechanism
-  - https://groups.google.com/forum/#!topic/rackhd/9PbSIMGXJZo
-
-- docker-ized microkernel
-  - https://groups.google.com/forum/#!topic/rackhd/cSYYxhtPWY0
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
