@@ -5,6 +5,11 @@
 - Password redaction and encryption.
   - multiple mechanisms in place today - recommend that we talk about what's there and refine to a single solution
 
+Follow up - CentOS microkernel/Docker based microkernel overlays
+ - discuss forward motion for microkernel tooling improvements/ease of dev
+ - outstanding proposal earlier on, not yet dug into: https://github.com/RackHD/RackHD/wiki/proposal-centos-based-microkernel
+ - https://groups.google.com/forum/#!topic/rackhd/cSYYxhtPWY0 (PDF for Docker based microkernel)
+
 Follow up - plug-able back end work:
 - https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
   - include Zack for discussion here
