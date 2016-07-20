@@ -1,6 +1,6 @@
 # Topic Backlog
 
-## Next Meeting 7/20/2016
+## Next Meeting 7/27/2016
 
 - Password redaction and encryption.
   - multiple mechanisms in place today - recommend that we talk about what's there and refine to a single solution
