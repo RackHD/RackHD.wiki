@@ -38,3 +38,4 @@ Follow up - plug-able back end work:
 - [6/15/2016] (https://groups.google.com/forum/#!topic/rackhd/ilrGFL98krk)
 - [6/28/2016] (https://groups.google.com/forum/#!topic/rackhd/rK9z8lpgwKE)
 - [7/13/2016] (https://groups.google.com/forum/#!topic/rackhd/A6fZOVRlccM)
+- [7/20/2016] (https://groups.google.com/forum/#!topic/rackhd/525OyeZDWHE) _effectively canceled_
