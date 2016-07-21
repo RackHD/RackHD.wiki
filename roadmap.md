@@ -21,7 +21,7 @@
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] - COMPLETE | [maglev] (https://www.pivotaltracker.com/epic/show/2256788) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
-| [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
+| [[Task Annotations and Documentation|proposal-task-annotation]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[SSDP uPNP Support|proposal-ssdp-upnp-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2493387) |
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
 | [[Dell R730 SKU Pack|proposal-dell-r730-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
@@ -35,10 +35,10 @@
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] - COMPLETE | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
 | [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
-| [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] | _maglev_ |
+| [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] - COMPLETE | _maglev_ |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
-| [[Secure Erase Task|proposal-secure-erase-workflow-task]] |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
-| [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] | _maglev_ |
+| [[Secure Erase Task|proposal-secure-erase-workflow-task]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
+| [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] - COMPLETE | _maglev_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
 | [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
 | [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477991) |
@@ -49,9 +49,9 @@
 | --- | --- |
 | [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
 | [[Neighborhood Topology | proposal-neighborhood-physical-topology]] | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
-| [[Photon OS Install | proposal-photon-os-install]] | _maglev_ |
-| [[Event Notification: Server Node | proposal-server-node-event]] | _maglev_ |
-| [[Event Notification: Switch Node | proposal-switch-node-event]] | _maglev_ |
+| [[Photon OS Install | proposal-photon-os-install]] - COMPLETE | _maglev_ |
+| [[Event Notification: Server Node | proposal-server-node-event]] - COMPLETE | _maglev_ |
+| [[Event Notification: Switch Node | proposal-switch-node-event]] - COMPLETE | _maglev_ |
 | [[Event Notification: Heartbeat|RackHD-Heartbeat-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2585407) |
 | [[Event Notification: Server Health State|Proposal-Server-Health-State-Event]] | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733825) |
 | [[Event Notification: Switch Health State|Proposal-Switch-Health-State-Event]] | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733827) |
