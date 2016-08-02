@@ -67,8 +67,7 @@
 | [[(optional-configurable) Persistence Layers for RackHD|(optional-configurable)-Persistence-Layers-for-RackHD]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
 | Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
-| ... | ... |
-| [[Platform-A discovery|proposal-platformA-discovery-support]] - ON HOLD | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
+| [[Platform-A discovery (POC Demo)|proposal-platformA-discovery-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 
 ### Unscheduled
 
