@@ -6,6 +6,8 @@
 
 Platform A is an internal EMC platform that hosts a redfish interface. RackHD needs to provide a general set of functions like discovery/telemetry/bootstrap/reboot/pcycle for the platform and for the elements within the platform. 
 
+Development of these particular features were prioritized for POC demonstrations.  New features, in addition to extending features developed out of this proposal, will be tracked in separate proposals.
+
 ## Goals
 
 - Platform Discovery
@@ -25,20 +27,20 @@ Platform A is an internal EMC platform that hosts a redfish interface. RackHD ne
   - Pave and Level a logical server 
     - Free up/ the resources, wipe content from drive, put back in the “resource pool”.  
 - Telemetry
-  - Gather Power (PSU) usage telemetry data at the element and platform level 
+  - Gather Power (PSU) usage telemetry data at the element and platform level (Unavailable at the time of the demo)
   - Gather Environmental (temp and fan speeds) telemetry data
   - Gather System telemetry data ( Genealogy associated with logical servers)
   - Gather Element telemetry data (Genealogy associated with elements)
-  - Gather Processor telemetry data (Genealogy, thermal, and utilization
+  - Gather Processor telemetry data (Genealogy, thermal, and utilization)
   - Gather compute element telemetry data (Genealogy, CPU, mem, utilization and performance data)
   - Gather DIMM telemetry data (Genealogy, thermal, and utilization)
   - Gather Drive telemetry data (Genealogy)
   - Gather Chassis telemetry data (Genealogy)
   - Gather VPD telemetry data (Cached copies of VPDs)
-  - Subscribe to available alerts from chassis manager
+  - Subscribe to available alerts from chassis manager (Unavailable at the time of the demo)
   - Gather available logs from logical servers
-  - Gather available logs from chassis manager
-- FW Version and FW Update 
+  - Gather available logs from chassis manager (Unavailable at the time of the demo)
+- FW Version and FW Update  (Unavailable at the time of the demo)
   - FW Components include:
     - Chassis Manager FW (CM, PSU)
     -	PSU
