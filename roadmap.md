@@ -25,7 +25,6 @@
 | [[Event Notification: Switch Health State|Proposal-Switch-Health-State-Event]] | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733827) |
 | [[Event Notification: Server Power State Change|Proposal-Server-Power-State-Change-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2604471) |
 | [[Event Notification: Rack Node | proposal-rack-events-notification]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2635551) |
-| [[CentOS based microkernel|proposal-centos-based-microkernel]] | _maglev_ |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
