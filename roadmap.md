@@ -27,6 +27,7 @@
 | [[Event Notification: Rack Node | proposal-rack-events-notification]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2635551) |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
+| [[Task Schema | proposal Task Schema]] |  maglev |
 | [[Footprint reduction from Queue|proposal-queue-footprint-reduction]] | _maglev_ |
 | [[Footprint reduction from Persistence|proposal-persistence-footprint-reduction]] | _maglev_ |
 | [[Docker deployment with security scanning|proposal-docker-deployment-with-security-scanning]] | _monorail_ |
@@ -35,15 +36,15 @@
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
 | Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
 | [[Platform-A discovery (POC Demo)|proposal-platformA-discovery-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
+| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
+| create SUSE-oriented RPM packages and SUSE installation docs | _unassigned_ |
 
 ### Unscheduled
 
 | Work Effort | Driving Team| 
 | --- | --- |
 | Cisco UCS workflow tasks | _unassigned_ |         
-| CentOS based deployment - RPM packages, docs, example VM | _unassigned_ |
 | [[Intel Rack Scale Design discovery and alignment|proposal-intel-rsd-investigation]] |  _unassigned_ |
-| [[Task Schema | proposal Task Schema]] |  maglev |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
