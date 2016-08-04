@@ -30,23 +30,22 @@
 | [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] - COMPLETE | gripen |
 | [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] - COMPLETE | _monorail_ |
 | [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
-| ... | ... |
-| [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Per port switch telemetry|proposal-per-port-switch-telemetry]] - COMPLETE | [monorail](https://www.pivotaltracker.com/epic/show/2489293) |
-| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
-| [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
 | [[Node added/removed events|proposal-AMQP-notifications-on-node-discovery-or-inaccessibility]] - COMPLETE | _maglev_ |
-| [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
 | [[Secure Erase Task|proposal-secure-erase-workflow-task]] - COMPLETE |  [maglev](https://www.pivotaltracker.com/epic/show/2242444) |
 | [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] - COMPLETE | _maglev_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
-| [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
 | [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477991) |
 
 ### Q3
 
 | Work Effort | Driving Team| 
 | --- | --- |
+| [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
+| [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
+| [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
+| [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
+| [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
 | [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
 | [[Neighborhood Topology | proposal-neighborhood-physical-topology]] | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
 | [[Photon OS Install | proposal-photon-os-install]] - COMPLETE | _maglev_ |
