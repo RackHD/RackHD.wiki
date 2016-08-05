@@ -33,7 +33,6 @@
 | [[Docker deployment with security scanning|proposal-docker-deployment-with-security-scanning]] | _monorail_ |
 | [[Discover network topology|proposal-discover-network-topology]] - COMPLETE | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2517789) |
 | [[(optional-configurable) Persistence Layers for RackHD|(optional-configurable)-Persistence-Layers-for-RackHD]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
-| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _maglev_ |
 | Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
 | [[Platform-A discovery (POC Demo)|proposal-platformA-discovery-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[CentOS based deployment - RPM packages, docs|https://github.com/RackHD/RackHD/wiki/proposal-centos-based-packages-and-install]] | _unassigned_ |
@@ -43,7 +42,8 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
-| Cisco UCS workflow tasks | _unassigned_ |         
+| Cisco UCS workflow tasks | _unassigned_ |
+| [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _unassigned_ |
 | [[Intel Rack Scale Design discovery and alignment|proposal-intel-rsd-investigation]] |  _unassigned_ |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
 | [[SKU Pack Registry|proposal-sku-pack-registry]] | [gripen](https://www.pivotaltracker.com/epic/show/2268082) |
