@@ -1,6 +1,6 @@
 # Topic Backlog
 
-## Next Meeting 8/10/2016
+## Next Meeting 8/17/2016
 
 - Discuss FIT effort from George
   - https://github.com/RackHD/RackHD/pull/370/
