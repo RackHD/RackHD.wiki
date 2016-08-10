@@ -26,6 +26,8 @@ Follow up - plug-able back end work:
 
 - unused configuration files (RackHD bug - https://github.com/RackHD/RackHD/issues/285)
 
+- Whether to include docker management and virtual node (https://groups.google.com/forum/#!topic/rackhd/MC0ni2Cyjqg)
+
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
 - [4/13/2016] (https://groups.google.com/forum/#!topic/rackhd/uxCVAkK2hT0)
