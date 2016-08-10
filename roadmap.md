@@ -13,7 +13,7 @@
 | [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
 | [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
-| [[Integration test expansion|proposal-integration-test-expansion]] | _maglev_ & _peter's new team_ |
+| [[Integration test expansion|proposal-integration-test-expansion]] | _corsair test team_ |
 | [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
 | [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
 | [[Neighborhood Topology | proposal-neighborhood-physical-topology]] | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
