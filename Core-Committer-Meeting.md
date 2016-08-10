@@ -2,22 +2,13 @@
 
 ## Next Meeting 8/10/2016
 
-- Password redaction and encryption.
-  - multiple mechanisms in place today - recommend that we talk about what's there and refine to a single solution
-  - any followup needed here?
-
-Follow up - plug-able back end work:
-- https://github.com/RackHD/RackHD/wiki/%28optional-configurable%29-Persistence-Layers-for-RackHD
-  - include Zack for discussion here
-  - specific follow up:
-    - Brian suggesting use of per-model backend storage selection, and updating testing to accomodate
-    - Migration efforts - switching from MongoID to UUID in reference cases, include with OBM migration effort, and how to handle migrations like this in general in the future 
+- Discuss FIT effort from George
+  - https://github.com/RackHD/RackHD/pull/370/
+  - how to integrate it into existing testing
+  - when/how to add into quality gates
 
 - task schema URI routes
   - https://groups.google.com/forum/#!topic/rackhd/_x2YOkhOloE
-
-- where do migration scripts live and how do we want to organize them?
-  - (OBM data model migration script)
 
 - proposal to add "state" and "obmstate" to models for nodes
   - https://groups.google.com/forum/#!topic/rackhd/EcAIRdVx42E
@@ -40,3 +31,4 @@ Follow up - plug-able back end work:
 - [7/13/2016] (https://groups.google.com/forum/#!topic/rackhd/A6fZOVRlccM)
 - [7/20/2016] (https://groups.google.com/forum/#!topic/rackhd/525OyeZDWHE) _effectively canceled_
 - [7/27/2016] (https://groups.google.com/forum/#!topic/rackhd/Ruoa4mc7mEQ)
+- [8/10/2016] (https://groups.google.com/forum/#!topic/rackhd/rEQ-a_frQBs)
