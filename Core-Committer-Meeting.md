@@ -3,6 +3,7 @@
 ## Next Meeting 8/17/2016
 
 - Discuss FIT effort from George
+  - https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
   - https://github.com/RackHD/RackHD/pull/370/
   - how to integrate it into existing testing
   - when/how to add into quality gates
@@ -13,11 +14,11 @@
 - proposal to add "state" and "obmstate" to models for nodes
   - https://groups.google.com/forum/#!topic/rackhd/EcAIRdVx42E
 
-- https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
-
 - unused configuration files (RackHD bug - https://github.com/RackHD/RackHD/issues/285)
 
-- Whether to include docker management and virtual node (https://groups.google.com/forum/#!topic/rackhd/MC0ni2Cyjqg)
+- OS release, process specifics
+
+- Follow up: 1.1 API deprecation timing
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
