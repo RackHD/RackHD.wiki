@@ -35,7 +35,7 @@
 | [[(optional-configurable) Persistence Layers for RackHD|(optional-configurable)-Persistence-Layers-for-RackHD]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464557) |
 | Check and Set workflow for all firmware in a hardware SKU | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464559) |
 | [[Platform-A discovery (POC Demo)|proposal-platformA-discovery-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
-| [[CentOS based deployment - RPM packages, docs|https://github.com/RackHD/RackHD/wiki/proposal-centos-based-packages-and-install]] | _unassigned_ |
+| [[CentOS based deployment - RPM packages, docs|https://github.com/RackHD/RackHD/wiki/proposal-centos-based-packages-and-install]] | monorail |
 | create SUSE-oriented RPM packages and SUSE installation docs | _unassigned_ |
 
 ### Unscheduled
