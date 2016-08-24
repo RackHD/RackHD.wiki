@@ -1,6 +1,6 @@
 # Topic Backlog
 
-## Next Meeting TBD (8/24 likely)
+## Next Meeting TBD (8/24)
 
 - Discuss FIT effort from George
   - https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
