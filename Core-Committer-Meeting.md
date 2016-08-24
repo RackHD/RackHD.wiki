@@ -1,12 +1,6 @@
 # Topic Backlog
 
-## Next Meeting TBD (8/24)
-
-- Discuss FIT effort from George
-  - https://github.com/RackHD/RackHD/wiki/proposal-integration-test-expansion
-  - https://github.com/RackHD/RackHD/pull/370/
-  - how to integrate it into existing testing
-  - when/how to add into quality gates
+## Next Meeting TBD (8/31)
 
 - open source release, process specifics
 
@@ -28,3 +22,4 @@
 - [7/27/2016] (https://groups.google.com/forum/#!topic/rackhd/Ruoa4mc7mEQ)
 - [8/10/2016] (https://groups.google.com/forum/#!topic/rackhd/rEQ-a_frQBs)
 - [8/17/2016] (https://groups.google.com/forum/#!topic/rackhd/aO2jknBM0J8)
+- [8/24/2016] (https://groups.google.com/forum/#!topic/rackhd/oH_NoVRitXY)
