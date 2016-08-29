@@ -15,8 +15,8 @@
 | [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _corsair test team_ |
 | [[Compute server decommission workflow|proposal-compute-server-decommision]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477989) |
-| [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
-| [[Neighborhood Topology | proposal-neighborhood-physical-topology]] | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
+| [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] - COMPLETE | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
+| [[Neighborhood Topology | proposal-neighborhood-physical-topology]] - COMPLETE | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
 | [[Photon OS Install | proposal-photon-os-install]] - COMPLETE | _maglev_ |
 | [[Event Notification: Server Node | proposal-server-node-event]] - COMPLETE | _maglev_ |
 | [[Event Notification: Switch Node | proposal-switch-node-event]] - COMPLETE | _maglev_ |
@@ -24,7 +24,7 @@
 | [[Event Notification: Server Health State|Proposal-Server-Health-State-Event]] | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733825) |
 | [[Event Notification: Switch Health State|Proposal-Switch-Health-State-Event]] | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733827) |
 | [[Event Notification: Server Power State Change|Proposal-Server-Power-State-Change-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2604471) |
-| [[Event Notification: Rack Node | proposal-rack-events-notification]] | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2635551) |
+| [[Event Notification: Rack Node | proposal-rack-events-notification]] - COMPLETE | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2635551) |
 | [[Standardize hardware ingest for RackHD|proposal-template-sku-ingest]] | _maglev_ |
 | [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
 | [[Task Schema | proposal Task Schema]] |  maglev |
