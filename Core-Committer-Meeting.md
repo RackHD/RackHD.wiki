@@ -1,6 +1,6 @@
 # Topic Backlog
 
-## Next Meeting TBD (8/31)
+## Next Meeting TBD (9/7)
 
 - open source release, process specifics
 
