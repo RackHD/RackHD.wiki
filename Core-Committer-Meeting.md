@@ -7,6 +7,7 @@
 - Follow up: 1.1 API deprecation timing
 
 - (Felix) Template unit-testing (https://github.com/RackHD/on-http/pull/427)
+- (Joe) Validation requirement with no payload - explicit content-type expected? (https://github.com/RackHD/RackHD/issues/388)
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
