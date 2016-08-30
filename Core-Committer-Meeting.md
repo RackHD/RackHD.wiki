@@ -7,6 +7,9 @@
 - Follow up: 1.1 API deprecation timing
 
 - (Felix) Template unit-testing (https://github.com/RackHD/on-http/pull/427)
+- (Joe) base Docker image issues
+  - some concerns around Alpine, and pkg just went bye-bye that broke our builds (https://github.com/RackHD/RackHD/issues/394)
+  - do we want to consider an alternative base image such as debian?
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
