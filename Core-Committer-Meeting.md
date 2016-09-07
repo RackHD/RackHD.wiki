@@ -12,6 +12,7 @@
   - do we want to consider an alternative base image such as debian?
 
 - (Joe) CircleCI, TravisCI, Coveralls, and Jenkins - CI strategy update
+  - invite Peter, et al - for this 
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
