@@ -15,7 +15,7 @@ RackHD makes active use of events on an AMQP bus, including task and workflow no
 - RackHD shall report a WARNING type of alert over AMQP when the SEL Log Full is reported. 
 - RackHD shall not automatically clear the SEL log when the log is full. 
 - This feature shall be developed and tested for the following servers: Platform-H, Platform-R (KP and TP), and Dell R730xd.
-
+- RackHD reports events based on action described in the table at the following link: https://docs.google.com/document/d/1dT9vHCsmqaWu9xQXauf_2qPKN7RfI6qbjk0RdjxWNs8/pub
 
 ## API
 
