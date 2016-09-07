@@ -1,12 +1,10 @@
 # Topic Backlog
 
-## Next Meeting TBD (9/7)
+## Next Meeting (9/14)
 
-- open source release, process specifics
-
+- Follow up: open source release, process specifics
 - Follow up: 1.1 API deprecation timing
 
-- (Felix) Template unit-testing (https://github.com/RackHD/on-http/pull/427)
 - (Joe) base Docker image issues
   - some concerns around Alpine, and pkg just went bye-bye that broke our builds (https://github.com/RackHD/RackHD/issues/394)
   - do we want to consider an alternative base image such as debian?
@@ -29,3 +27,4 @@
 - [8/10/2016] (https://groups.google.com/forum/#!topic/rackhd/rEQ-a_frQBs)
 - [8/17/2016] (https://groups.google.com/forum/#!topic/rackhd/aO2jknBM0J8)
 - [8/24/2016] (https://groups.google.com/forum/#!topic/rackhd/oH_NoVRitXY)
+- [9/7/2016] (https://groups.google.com/forum/#!topic/rackhd/2IpZ-ML9ECY)
