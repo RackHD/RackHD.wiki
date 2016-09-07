@@ -24,6 +24,7 @@ RackHD makes active use of events on an AMQP bus, including task and workflow no
 - RackHD shall not report pending states.
 - RackHD shall not report when an error event clears. 
 - This feature shall be developed and tested for the following switches: Cisco 3048, 9332, 9372.
+- RackHD reports events based on action described in the table at the following link: https://docs.google.com/spreadsheets/d/1JFCJkm1TIXQeXo9mHWC_waoz3X2TdIVQOG3lWyz9pcw/pubhtml
 
 ## API
 
