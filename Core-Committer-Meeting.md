@@ -11,6 +11,8 @@
   - some concerns around Alpine, and pkg just went bye-bye that broke our builds (https://github.com/RackHD/RackHD/issues/394)
   - do we want to consider an alternative base image such as debian?
 
+- (Joe) CircleCI, TravisCI, Coveralls, and Jenkins - CI strategy update
+
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
 - [4/13/2016] (https://groups.google.com/forum/#!topic/rackhd/uxCVAkK2hT0)
