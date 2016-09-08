@@ -4,7 +4,7 @@
 
 Today, when a new node is discovered, RackHD provides an alert notification to inform higher level software new hardware has been discovered. The higher level software then needs to make a request to RackHD to get the details of the new node. In order to optimize this process, both Benno (ISD) and Edgar (NFV) have made similar requests to have RackHD automatically post node details of newly discovered nodes. The capability should be delivered as a Node Registration workflow task that registers a node using an HTTP POST/request with node data included within it. 
 
-Use Case: A user customizes the the Discovery workflow (internal reference ORFS-311) to include the Node Registration task so when a new node is discovered, the Node Registration task is executed posting information to specified location. For example, RackHD may POST back to Puppet Master instance to register a node.
+Use Case: A user customizes the the Discovery workflow (internal reference ORFS-311/[[proposal-configurable-default-discovery-workflow]]) to include the Node Registration task so when a new node is discovered, the Node Registration task is executed posting information to specified location. For example, RackHD may POST back to Puppet Master instance to register a node.
 
 ## Goals
 
