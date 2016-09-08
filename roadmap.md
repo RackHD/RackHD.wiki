@@ -54,4 +54,7 @@
 | [[Image Server|proposal-RackHD-image-repo-server]] | _unassigned_ | 
 | [[Node simulator|proposal-rackhd-node-simulator]] | _unassigned_ | 
 | [[Long running task progress notification|proposal-long-running-task-progress-notification]] | _unassigned_ | 
-
+| [[Node registration task|proposal-node-registration-task]] | _unassigned_ |
+| [[configurable default discovery workflow|proposal-configurable-default-discovery-workflow]] | _unassigned_ |
+| [[decouple dhcp/lookup api|proposal-decouple-dhcp-lookup-api]] | _unassigned_ |
+| [[rest notification callback task|proposal-rest-notification-callback-task]] | _unassigned_ |
