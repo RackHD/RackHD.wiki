@@ -42,7 +42,7 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
-| Cisco UCS workflow tasks | _unassigned_ |
+| [[Cisco UCS discovery and inventory|proposal-cisco-ucs-discovery-and-inventory]] | _unassigned_ |
 | [[WS-MAN CIM Southbound protocol support|proposal-WS-MAN-CIM-southbound-support]] | _unassigned_ |
 | [[Intel Rack Scale Design discovery and alignment|proposal-intel-rsd-investigation]] |  _unassigned_ |
 | [[Workflow Programability|proposal-workflow-programability]] |  [monorail](https://www.pivotaltracker.com/epic/show/2242364) |
