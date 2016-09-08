@@ -1,4 +1,4 @@
-# node registration task
+# configurable default discovery workflow
 
 ## Background
 
