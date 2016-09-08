@@ -50,3 +50,8 @@
 | Network discovery refresh |  [monorail](https://www.pivotaltracker.com/epic/show/2242378) |
 | [[Coverity auto-scan in CI|proposal-coverity]] |  _unassigned_ |
 | RackHD in a Network Switch deployment | _unassigned_ |
+| [[Static file service|proposal-static-file-service]] | _unassigned_ | 
+| [[Image Server|proposal-RackHD-image-repo-server]] | _unassigned_ | 
+| [[Node simulator|proposal-rackhd-node-simulator]] | _unassigned_ | 
+| [[Long running task progress notification|proposal-long-running-task-progress-notification]] | _unassigned_ | 
+
