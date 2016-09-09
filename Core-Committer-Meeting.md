@@ -12,6 +12,9 @@
 - (Joe) CircleCI, TravisCI, Coveralls, and Jenkins - CI strategy update
   - invite Peter, et al - for this 
 
+- (Amy, Felix) SKU Pack and task dependency, Task Schema and forward plans
+  - invite Andre
+
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
 - [4/13/2016] (https://groups.google.com/forum/#!topic/rackhd/uxCVAkK2hT0)
