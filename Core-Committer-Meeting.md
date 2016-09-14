@@ -4,16 +4,8 @@
 
 - Follow up: open source release, process specifics
 - Follow up: 1.1 API deprecation timing
-
-- (Joe) base Docker image issues
-  - some concerns around Alpine, and pkg just went bye-bye that broke our builds (https://github.com/RackHD/RackHD/issues/394)
-  - do we want to consider an alternative base image such as debian?
-
-- (Joe) CircleCI, TravisCI, Coveralls, and Jenkins - CI strategy update
-  - invite Peter, et al - for this 
-
-- (Amy, Felix) SKU Pack and task dependency, Task Schema and forward plans
-  - invite Andre
+- Follow up: SKU pack dependency update
+- Follow up: CI options & choices
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
@@ -31,3 +23,4 @@
 - [8/17/2016] (https://groups.google.com/forum/#!topic/rackhd/aO2jknBM0J8)
 - [8/24/2016] (https://groups.google.com/forum/#!topic/rackhd/oH_NoVRitXY)
 - [9/7/2016] (https://groups.google.com/forum/#!topic/rackhd/2IpZ-ML9ECY)
+- [9/14/2016] (https://groups.google.com/forum/#!topic/rackhd/mqblqdnfNgw)
