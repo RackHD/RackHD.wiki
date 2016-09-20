@@ -37,7 +37,7 @@
 | [[Platform-A discovery (POC Demo)|proposal-platformA-discovery-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
 | [[CentOS based deployment - RPM packages, docs|https://github.com/RackHD/RackHD/wiki/proposal-centos-based-packages-and-install]] | monorail |
 | create SUSE-oriented RPM packages and SUSE installation docs | _unassigned_ |
-
+| [[OS Install Regression Test Stabilization|proposal-OS-Install-Regression-Test-Stabilization]] | [gripen](https://www.pivotaltracker.com/epic/show/3005943) |
 ### Unscheduled
 
 | Work Effort | Driving Team| 
