@@ -1,7 +1,8 @@
 # Topic Backlog
 
-## Next Meeting (9/14)
+## Next Meeting (9/21)
 
+- (Amy) Node updates - https://www.pivotaltracker.com/n/projects/1492888/stories/121049511
 - Follow up: open source release, process specifics
 - Follow up: 1.1 API deprecation timing
 - Follow up: SKU pack dependency update
