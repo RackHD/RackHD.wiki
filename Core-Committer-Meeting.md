@@ -8,6 +8,7 @@
 - Follow up (Joe): open source release, process specifics
 - Follow up: SKU pack dependency update
 - Follow up: (Joe) 1.1 API deprecation timing
+- (Amy) release naming
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
