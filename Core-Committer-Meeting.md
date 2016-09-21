@@ -1,12 +1,13 @@
 # Topic Backlog
 
-## Next Meeting (9/21)
+## Next Meeting (10/5)
 
-- (Amy) Node updates - https://www.pivotaltracker.com/n/projects/1492888/stories/121049511
-- Follow up: open source release, process specifics
-- Follow up: 1.1 API deprecation timing
+- (Leo, Amy) - RackHD Image Repo server
+  - https://github.com/RackHD/RackHD/wiki/proposal-RackHD-image-repo-server
+  - Amy: https://groups.google.com/forum/#!topic/rackhd/Mm6C-MKxpXk
+- Follow up (Joe): open source release, process specifics
 - Follow up: SKU pack dependency update
-- Follow up: CI options & choices
+- Follow up: (Joe) 1.1 API deprecation timing
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
@@ -25,3 +26,4 @@
 - [8/24/2016] (https://groups.google.com/forum/#!topic/rackhd/oH_NoVRitXY)
 - [9/7/2016] (https://groups.google.com/forum/#!topic/rackhd/2IpZ-ML9ECY)
 - [9/14/2016] (https://groups.google.com/forum/#!topic/rackhd/mqblqdnfNgw)
+- [9/21/2016] (https://groups.google.com/forum/#!topic/rackhd/TLjTfHArXoU)
