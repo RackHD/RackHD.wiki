@@ -9,6 +9,7 @@
 - Follow up: SKU pack dependency update
 - Follow up: (Joe) 1.1 API deprecation timing
 - (Amy) release naming
+- (Joe) extending the reach w/ external REST services
 
 # Meeting notes
 - [4/6/2016] (https://groups.google.com/forum/#!topic/rackhd/pbTgDlMEH1Qs)
