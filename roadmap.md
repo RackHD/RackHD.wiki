@@ -10,7 +10,7 @@
 
 | Work Effort | Driving Team| 
 | --- | --- |
-| [[RackHD V2 API|proposal-v2-api-with-swagger]] |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
+| [[RackHD V2 API|proposal-v2-api-with-swagger]] - COMPLETE |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
 | [[Event & Alert structure documentation|proposal-document-events-from-workflows-and-telemetry]] | [stryker](https://www.pivotaltracker.com/projects/1496834/epics/2464531) |
 | [[authentication on by default|proposal-authentication-on-by-default]] | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2537609) |
 | [[Integration test expansion|proposal-integration-test-expansion]] | _corsair test team_ |
