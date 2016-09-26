@@ -5,6 +5,10 @@
 - (Leo, Amy) - RackHD Image Repo server
   - https://github.com/RackHD/RackHD/wiki/proposal-RackHD-image-repo-server
   - Amy: https://groups.google.com/forum/#!topic/rackhd/Mm6C-MKxpXk
+- (Amy) ODR-889
+  - updating authentication tokens to be common between RackHD 2.0 and Redfish APIs
+- (Brian) Task Schema mockup/proof of concept
+
 - Follow up (Joe): open source release, process specifics
 - Follow up: SKU pack dependency update
 - Follow up: (Joe) 1.1 API deprecation timing
