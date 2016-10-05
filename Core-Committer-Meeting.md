@@ -1,6 +1,6 @@
 # Topic Backlog
 
-## Next Meeting (10/5)
+## Next Meeting (TBD)
 
 - (Leo, Amy) - RackHD Image Repo server
   - https://github.com/RackHD/RackHD/wiki/proposal-RackHD-image-repo-server
