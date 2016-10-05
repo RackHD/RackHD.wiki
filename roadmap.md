@@ -38,6 +38,7 @@
 | [[CentOS based deployment - RPM packages, docs|https://github.com/RackHD/RackHD/wiki/proposal-centos-based-packages-and-install]] | monorail |
 | create SUSE-oriented RPM packages and SUSE installation docs | _unassigned_ |
 | [[OS Install Regression Test Stabilization|proposal-OS-Install-Regression-Test-Stabilization]] | [gripen](https://www.pivotaltracker.com/epic/show/3005943) |
+| [[on-taskgraph Microservice Refactoring|proposal-on-taskgraph-microservice-refactor]] | [gripen](https://www.pivotaltracker.com/epic/show/3029457) |
 ### Unscheduled
 
 | Work Effort | Driving Team| 
