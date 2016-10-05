@@ -2,12 +2,6 @@
 
 ## Next Meeting (10/5)
 
-- Follow up: (Joe) 1.1 API deprecation timing
-- (Amy) ODR-889
-  - updating authentication tokens to be common between RackHD 2.0 and Redfish APIs
-- (Joe) extending the reach w/ external REST services
-
-- (Brian) Task Schema mockup/proof of concept
 - (Leo, Amy) - RackHD Image Repo server
   - https://github.com/RackHD/RackHD/wiki/proposal-RackHD-image-repo-server
   - Amy: https://groups.google.com/forum/#!topic/rackhd/Mm6C-MKxpXk
@@ -32,3 +26,4 @@
 - [9/7/2016] (https://groups.google.com/forum/#!topic/rackhd/2IpZ-ML9ECY)
 - [9/14/2016] (https://groups.google.com/forum/#!topic/rackhd/mqblqdnfNgw)
 - [9/21/2016] (https://groups.google.com/forum/#!topic/rackhd/TLjTfHArXoU)
+- [10/5/2016] (https://groups.google.com/forum/#!topic/rackhd/spUEsQ6GNZs)
