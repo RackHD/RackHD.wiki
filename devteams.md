@@ -2,6 +2,11 @@
 
 These teams are actively assigned work in the [[RackHD Roadmap|roadmap]].
 
+## Corsair
+
+* based in Plymouth, MN
+* [PivotalTracker Project for Corsair](https://www.pivotaltracker.com/n/projects/1882747) 
+
 ## Gripen
 
 * based in Hopkinton, MA
