@@ -40,31 +40,6 @@
 | [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] - COMPLETE | [maglev] (https://www.pivotaltracker.com/epic/show/2256788) |
 | [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
 | [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
-| [[Task Annotations and Documentation|proposal-task-annotation]] | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
-| [[SSDP uPNP Support|proposal-ssdp-upnp-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2493387) |
-| [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
-| [[Dell R730 SKU Pack|proposal-dell-r730-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353341) |
-| [[Quanta 1U1N SKU Pack|proposal-quanta-1u1n-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2353343) |
-| [[Switch SKU Packs|proposal-switch-sku-packs]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477983) |
-| [[Integration Test Deterministic improvements|proposal-deterministic-improvements-in-integration-tests]] - COMPLETE | gripen |
-| [[node LTS by default, deprecate node 0.10|proposal-upgrade-node]] - COMPLETE | _monorail_ |
-| [[ARP based ip lookup poller|proposal-arp-based-ip-lookup-poller]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464561) |
-
-### Q2
-
-
-| Work Effort | Driving Team| 
-| --- | --- |
-| [[UEFI support|proposal-uefi-support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2244728) |
-| [[Ubuntu OS Install|proposal-ubuntu-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250212) |
-| [[SLES OS Install|proposal-sles-os-install]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2250200) |
-| [[SKU Template Rendering in Task Workflow Definition|proposal-SKU-Template-Rendering-in-Task-Workflow-Definition]] - COMPLETE |[maglev](https://www.pivotaltracker.com/epic/show/2350791) |
-| [[Network Switch Autoinstall and Discovery|proposal-network-switch-install]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2242362) |
-| [[Inband Management|proposal-inband_management]] - COMPLETE |  [monorail](https://www.pivotaltracker.com/epic/show/2330705) |
-| [[Dell R630 and R6320 SKU Pack|proposal-dell-r630-c6320-L2-support]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2247536) |
-| [[Benchmarks for RackHD footprint|proposal-footprint-benchmarks]] - COMPLETE | [maglev] (https://www.pivotaltracker.com/epic/show/2256788) |
-| [[Quanta SKU Pack with firmware support|proposal-quanta-sku-pack-with-firmware]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2393919) |
-| [[Platform-I SKU Pack|proposal-platform-I-sku-pack]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2242456) |
 | [[Task Annotations and Documentation|proposal-task-annotation]] - COMPLETE | [maglev](https://www.pivotaltracker.com/epic/show/2373723) |
 | [[SSDP uPNP Support|proposal-ssdp-upnp-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2493387) |
 | [[Full Redfish 1.0 Northbound API support|Proposal-Full-Redish-1.0-API-RackHD-Support]] - COMPLETE |  [gripen](https://www.pivotaltracker.com/epic/show/2344077) |
@@ -80,3 +55,25 @@
 | [[Dell BIOS settings get/set tasks|proposal-dell-bios-detail-task]] - COMPLETE | _maglev_ |
 | [[Panduit Smart Rack Support|proposal-panduit-smart-rack]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477993) |
 | [[Platform-R SKU packs with workflows|proposal-platform-r-skupacks]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2477991) |
+
+### Q3
+
+| Work Effort | Driving Team| 
+| --- | --- |
+| [[RackHD V2 API|proposal-v2-api-with-swagger]] - COMPLETE |  [stryker](https://www.pivotaltracker.com/epic/show/2244744) |
+| [[Passively add/remove rack node | proposal-passively-add-remove-a-rack-node]] - COMPLETE | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2695371) |
+| [[Neighborhood Topology | proposal-neighborhood-physical-topology]] - COMPLETE | [monorail](https://www.pivotaltracker.com/projects/1492888/epics/2633731) |
+| [[Photon OS Install | proposal-photon-os-install]] - COMPLETE | _maglev_ |
+| [[Event Notification: Server Node | proposal-server-node-event]] - COMPLETE | _maglev_ |
+| [[Event Notification: Switch Node | proposal-switch-node-event]] - COMPLETE | _maglev_ |
+| [[Event Notification: Heartbeat|RackHD-Heartbeat-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2585407) |
+| [[Event Notification: Server Health State|Proposal-Server-Health-State-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733825) |
+| [[Event Notification: Switch Health State|Proposal-Switch-Health-State-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/n/projects/1492890/epics/2733827) |
+| [[Event Notification: Server Power State Change|Proposal-Server-Power-State-Change-Event]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2604471) |
+| [[Event Notification: Rack Node | proposal-rack-events-notification]] - COMPLETE | [monorail] (https://www.pivotaltracker.com/projects/1492888/epics/2635551) |
+| [[Windows OS provisioning workflow|proposal-windows-server-2012-OS-install]] - COMPLETE | [gripen] (https://www.pivotaltracker.com/projects/1492890/epics/2464555) |
+| [[Discover network topology|proposal-discover-network-topology]] - COMPLETE | [gripen](https://www.pivotaltracker.com/projects/1492890/epics/2517789) |
+| [[Platform-A discovery (POC Demo)|proposal-platformA-discovery-support]] - COMPLETE | [gripen](https://www.pivotaltracker.com/epic/show/2332077) |
+
+
+
