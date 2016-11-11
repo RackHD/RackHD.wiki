@@ -1,23 +1,23 @@
 **Needs more reviews**
 
-- https://github.com/RackHD/RackHD/pull/431(merged)
+- https://github.com/RackHD/RackHD/pull/431 (merged)
 - https://github.com/RackHD/on-skupack/pull/51
 - https://github.com/RackHD/on-tftp/pull/53
 - https://github.com/RackHD/on-http/pull/497
-- https://github.com/RackHD/on-tools/pull/25(merged)
-- https://github.com/RackHD/on-tools/pull/26(merged)
-- https://github.com/RackHD/on-tools/pull/28(merged)
-- https://github.com/RackHD/on-tools/pull/29(merged)
+- https://github.com/RackHD/on-tools/pull/25 (merged)
+- https://github.com/RackHD/on-tools/pull/26 (merged)
+- https://github.com/RackHD/on-tools/pull/28 (merged)
+- https://github.com/RackHD/on-tools/pull/29 (merged)
 - https://github.com/RackHD/on-tools/pull/30
 - https://github.com/RackHD/on-tools/pull/31
 - https://github.com/RackHD/RackHD/pull/458
-- https://github.com/RackHD/on-tools/pull/32(merged)
+- https://github.com/RackHD/on-tools/pull/32 (merged)
 - https://github.com/RackHD/on-core/pull/217
 - https://github.com/RackHD/on-taskgraph/pull/176
 - https://github.com/RackHD/RackHD/pull/459
 - https://github.com/RackHD/RackHD/pull/460
 - https://github.com/RackHD/on-http/pull/512
-- https://github.com/RackHD/on-skupack/pull/55(merged)
+- https://github.com/RackHD/on-skupack/pull/55 (merged)
 
 **Awaiting response from owner**
 
@@ -49,7 +49,7 @@
 - https://github.com/RackHD/on-core/pull/211
 - https://github.com/RackHD/on-http/pull/500
 - https://github.com/RackHD/rackhd.github.io/pull/1
-- https://github.com/RackHD/on-http/pull/505(merged)
+- https://github.com/RackHD/on-http/pull/505 (merged)
 - https://github.com/RackHD/on-tasks/pull/363
 
 
