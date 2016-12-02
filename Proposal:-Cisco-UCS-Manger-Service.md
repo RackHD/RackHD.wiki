@@ -5,6 +5,7 @@ RI-83 https://rackhd.atlassian.net/browse/RI-83
 Background:
 
 This proposal is for creating a service for RackHD to allow it to discover and control servers connected to a Cisco UCS manager.  See RI-83 https://rackhd.atlassian.net/browse/RI-83 for more information on Cisco USC Manger.  
+
 This new service will run on a RackHD system and interface to a Cisco USC Manager via the Cisco UCS Manager XML Api.  It will then convert the XML data into a useable form for RackHD and provide it to RackHD via a REST interface.  
 Goals:	
 
