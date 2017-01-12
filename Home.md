@@ -15,4 +15,5 @@
   * [How-To Articles](https://github.com/RackHD/RackHD/wiki/RackHD-How-To-Articles)
 
 * [Issues/Buglist](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3ARackHD)
-* [[Roadmap|roadmap]]
+
+* [Roadmap] (https://rackhd.atlassian.net/wiki/pages/viewpage.action?pageId=19824661)
