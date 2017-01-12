@@ -94,7 +94,7 @@
 | [[OS Install Regression Test Stabilization|proposal-OS-Install-Regression-Test-Stabilization]] | [gripen](https://www.pivotaltracker.com/epic/show/3005943) |
 | [[on-taskgraph Microservice Refactoring|proposal-on-taskgraph-microservice-refactor]] | [gripen] (https://www.pivotaltracker.com/epic/show/3029457) and [stryker] (https://www.pivotaltracker.com/epic/show/3104853)|
 
-### Futures (captured in RackHD Initiatives)
+### Futures (captured in RackHD Initiatives) (https://rackhd.atlassian.net/secure/RapidBoard.jspa?rapidView=13&view=detail&selectedIssue=RI-23) 
 
 | Work Effort | Driving Team| 
 | --- | --- |
